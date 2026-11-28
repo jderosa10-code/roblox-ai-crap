@@ -1,0 +1,40 @@
+i started a new project, a gta-like roleplay game set in tokyo. here's how i got the most realistic look i can get in roblox for now, 27 steps from the plain import to the edit, what each one does, and what to tell your ai.
+
+ambientcg, free cc0 scans: https://ambientcg.com
+poly haven, free cc0 scans: https://polyhaven.com
+how i make 3d maps with ai: https://youtu.be/uwIY2SN4zoI
+join the yorusdevs discord, we share ai workflows and ai tools there: https://discord.gg/P9zKXJdWpj
+
+0:00 my new gta-like game in tokyo
+0:32 the map, the plain import
+0:45 step 1: render fidelity
+1:04 step 2: color maps
+1:22 step 3: normal maps
+1:40 step 4: roughness and metalness
+1:57 step 5: environment light
+2:16 step 6: real scans
+3:03 step 7: a rougher road
+3:24 step 8: the golden sun
+3:57 step 9: your own sky
+4:48 step 10: atmosphere
+5:03 step 11: a skyline
+5:18 step 12: sharper shadows
+5:31 step 13: light parts
+5:52 step 14: contact shadows
+6:35 step 15: rounded edges
+6:58 step 16: grime
+7:25 step 17: every building its own shade
+7:40 step 18: trees
+7:57 step 19: street furniture
+8:35 step 20: the wet floor
+8:50 step 21: a bit of gloss
+9:04 step 22: the glass
+9:28 step 23: glowing signs and lights
+9:48 step 24: the camera effects
+10:07 step 25: depth of field
+10:23 step 26: wind and dust
+10:35 step 27: the edit
+10:52 what roblox cant do
+11:15 from this, to this
+
+#ai #roblox #robloxdev #gamedev #robloxstudio #aiworkflow
