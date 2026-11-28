@@ -22,17 +22,16 @@ Notes on every video and Short from the [YorusDevs](https://www.youtube.com/@yor
 | [Maps & environments](guides/maps-and-environments.md) | Gray-boxing, bot playtests, code-built pieces, hiding map edges, destruction |
 | [VFX](guides/vfx.md) | AI-drawn white-layer effects, Unreal Niagara bakes, flipbooks, anime style, timing |
 | [Animation](guides/animation.md) | Retargeting Unreal animations, FreeMoCap, Roblox Prompt-to-Animation, NVIDIA Kimodo, AI-video mocap |
-| [3D models & assets](guides/3d-models-and-assets.md) | Concept art tips, Blender code-built models vs image-to-3D, brush-stroke texturing, outfits |
-| [Sound & music](guides/sound-and-music.md) | AI SFX via fal/Replicate APIs, cleanup, Roblox upload, local AI music |
+| [3D models & assets](guides/3d-models-and-assets.md) | Concept art tips, Tripo batch image-to-3D, Blender cleanup scripts, brush-stroke texturing, outfits |
+| [Sound & music](guides/sound-and-music.md) | AI SFX via fal/Replicate APIs, local AI music with ComfyUI + YuE 2, loops, Roblox upload limits |
 | [Game UI](guides/game-ui.md) | Layered UI, 9-slice, timing tables, AI drawing vs image models |
-| [Thumbnails & marketing](guides/thumbnails-and-marketing.md) | Screenshot-to-thumbnail, inpainting, Roblox thumbnail rules |
+| [Thumbnails & marketing](guides/thumbnails-and-marketing.md) | Thumbnails, in-game and AI-video trailers, Roblox page rules |
 | [AI workflow & tools](guides/ai-workflow-and-tools.md) | MCP setups, tool list, model comparison, Roblox limits cheat sheet |
 
 ## Status
 
 - [x] Catalog of all 107 videos
-- [x] Transcripts + notes for **14 of 17 long-form videos**
-- [ ] 3 long-form videos left: game trailers, game OST, 232 swords
+- [x] Transcripts + notes for **all 17 long-form videos**
 - [x] Topic guides (9), updated as notes come in
 - Shorts are out of scope (raw files from them are kept in `transcripts/raw/` but not written up)
 

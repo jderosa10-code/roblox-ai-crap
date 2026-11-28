@@ -1,6 +1,6 @@
 # YorusDevs video catalog
 
-Source: https://www.youtube.com/@yorusdevs. Captured 2026-11-28 (newest first). **14/17 long-form videos have notes.** Shorts are listed for reference only.
+Source: https://www.youtube.com/@yorusdevs. Captured 2026-11-28 (newest first). **17/17 long-form videos have notes.** Shorts are listed for reference only.
 
 ## Long-form videos (17)
 
@@ -14,14 +14,14 @@ Source: https://www.youtube.com/@yorusdevs. Captured 2026-11-28 (newest first). 
 | 6 | [Roblox's New AI vs NVIDIA's FREE AI Animations](https://www.youtube.com/watch?v=pfxclxnZYxs) | 8:17 | 35000 | [✅](../transcripts/pfxclxnZYxs.txt) | [✅](../notes/pfxclxnZYxs-roblox-ai-vs-nvidia-kimodo-animations.md) |
 | 7 | [Claude made EVERY ANIMATION in my horror ROBLOX game](https://www.youtube.com/watch?v=4uufrxxUajs) | 8:58 | 9500 | [✅](../transcripts/4uufrxxUajs.txt) | [✅](../notes/4uufrxxUajs-ai-video-mocap-monster-animations.md) |
 | 8 | [Fable 5.2 Is CRAZY for Game UI](https://www.youtube.com/watch?v=e3U3lJDftOQ) | 10:07 | 7500 | [✅](../transcripts/e3U3lJDftOQ.txt) | [✅](../notes/e3U3lJDftOQ-ai-game-ui-layers.md) |
-| 9 | [Make Roblox game trailers with AI](https://www.youtube.com/watch?v=1v87Baic6Dc) | 8:31 | 5700 | ☐ | ☐ |
+| 9 | [Make Roblox game trailers with AI](https://www.youtube.com/watch?v=1v87Baic6Dc) | 8:31 | 5700 | [✅](../transcripts/1v87Baic6Dc.txt) | [✅](../notes/1v87Baic6Dc-roblox-game-trailers-with-ai.md) |
 | 10 | [Fable 5.2 is insane for Roblox and AAA game developers](https://www.youtube.com/watch?v=lnAsAGTUVdI) | 9:22 | 22000 | [✅](../transcripts/lnAsAGTUVdI.txt) | [✅](../notes/lnAsAGTUVdI-fable-5-2-for-roblox-and-aaa.md) |
 | 11 | [Claude is Crazy at making GAME SOUND EFFECTS](https://www.youtube.com/watch?v=i-3U2GPSVVk) | 8:09 | 6500 | [✅](../transcripts/i-3U2GPSVVk.txt) | [✅](../notes/i-3U2GPSVVk-ai-game-sound-effects.md) |
-| 12 | [AI is getting insane for GAME OST](https://www.youtube.com/watch?v=GnIqtCwMmdw) | 7:33 | 2900 | ☐ | ☐ |
+| 12 | [AI is getting insane for GAME OST](https://www.youtube.com/watch?v=GnIqtCwMmdw) | 7:33 | 2900 | [✅](../transcripts/GnIqtCwMmdw.txt) | [✅](../notes/GnIqtCwMmdw-ai-game-music-comfyui-yue2.md) |
 | 13 | [How Opus 5.5 drew every visual effect in my Roblox game](https://www.youtube.com/watch?v=7VQpF5ERE0M) | 5:01 | 37000 | [✅](../transcripts/7VQpF5ERE0M.txt) | [✅](../notes/7VQpF5ERE0M-ai-draws-vfx-in-photocraft.md) |
 | 14 | [How I made all my Roblox sword animations with Opus 5.5](https://www.youtube.com/watch?v=X8L-mP92zcA) | 6:37 | 133000 | [✅](../transcripts/X8L-mP92zcA.txt) | [✅](../notes/X8L-mP92zcA-sword-animations-unreal-and-freemocap.md) |
 | 15 | [How Opus 5.5 built my entire game map in Blender](https://www.youtube.com/watch?v=Ba0kl4rTOLo) | 5:56 | 11000 | [✅](../transcripts/Ba0kl4rTOLo.txt) | [✅](../notes/Ba0kl4rTOLo-ai-blender-mcp-world-models.md) |
-| 16 | [How I made 232 Roblox Swords with AI (full workflow)](https://www.youtube.com/watch?v=FA_d0M3-Onw) | 5:57 | 8500 | ☐ | ☐ |
+| 16 | [How I made 232 Roblox Swords with AI (full workflow)](https://www.youtube.com/watch?v=FA_d0M3-Onw) | 5:57 | 8500 | [✅](../transcripts/FA_d0M3-Onw.txt) | [✅](../notes/FA_d0M3-Onw-232-roblox-swords-with-tripo.md) |
 | 17 | [I made a viral Sword Roblox Game with Opus 5.5](https://www.youtube.com/watch?v=LWx1TePJU84) | 8:35 | 19000 | [✅](../transcripts/LWx1TePJU84.txt) | [✅](../notes/LWx1TePJU84-viral-sword-game-made-with-ai.md) |
 
 ## Shorts (not being written up) (90)

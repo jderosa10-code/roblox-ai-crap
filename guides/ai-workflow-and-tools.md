@@ -36,7 +36,11 @@ Patterns that show up across all the videos.
 | Tripo | Image-to-3D for equippables | (via ChatGPT or Customuse) |
 | FreeMoCap installer | Motion capture app | https://freemocap.org |
 | Fab | Unreal animation packs (check the license) | fab.com |
-| ComfyUI + YuE 2 | Free local music generation | — |
+| ComfyUI + YuE 2 | Free local music generation | https://www.comfy.org/download, https://github.com/multimodal-art-projection/YuE |
+| Tripo CLI / Codex plugin | Batch image-to-3D | https://www.tripo3d.ai |
+| Seedance 2.5 | AI video from animatic plus pictures | on BytePlus, fal, Replicate |
+| FilmCraft | Free open-source video editor the AI can drive | https://github.com/storytold/filmcraft |
+| OBS | Recording (the AI can configure it) | https://obsproject.com |
 | Blender MCP | AI drives Blender | https://www.blender.org/lab/mcp-server/ |
 | ambientCG / Poly Haven | CC0 PBR scans | https://ambientcg.com, https://polyhaven.com |
 
@@ -56,5 +60,6 @@ Patterns that show up across all the videos.
 - Skybox: two faces are flipped and the top is rotated.
 - Front faces only: inside-out faces vanish. Overlapping faces flicker (offset about 1/20 stud).
 - Red droplet VFX can read as blood and get your account a warning.
-- Uploaded audio must pass moderation before it plays.
+- Uploaded audio must pass moderation before it plays. Audio files must be under 20 MB and under 7 min; 2,000 uploads per 30 days if ID-verified, otherwise 100.
+- Game-page videos: 3 uploads per month (rejections count), no voiceover, lyrics or ad-like text.
 - Uploaded assets can be reused by anyone with the ID. Use asset privacy for licensed content.
