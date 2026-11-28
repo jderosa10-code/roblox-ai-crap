@@ -14,16 +14,28 @@ Notes on every video and Short from the [YorusDevs](https://www.youtube.com/@yor
 | `guides/<topic>.md` | Everything on a topic merged across videos (written once notes are done) |
 | `tools/` | Scripts that fetch and clean transcripts |
 
+## Start here: topic guides
+
+| Guide | Covers |
+|---|---|
+| [Lighting & realism](guides/lighting-and-realism.md) | Realistic and stylized lighting checklists, Roblox lighting limits |
+| [Maps & environments](guides/maps-and-environments.md) | Gray-boxing, bot playtests, code-built pieces, hiding map edges, destruction |
+| [VFX](guides/vfx.md) | Unreal Niagara bakes, flipbooks, anime effect style, timing |
+| [Animation](guides/animation.md) | Roblox Prompt-to-Animation, NVIDIA Kimodo, AI-video mocap, retargeting |
+| [Game UI](guides/game-ui.md) | Layered UI, 9-slice, timing tables, AI drawing vs image models |
+| [Thumbnails & marketing](guides/thumbnails-and-marketing.md) | Screenshot-to-thumbnail, inpainting, Roblox thumbnail rules |
+| [AI workflow & tools](guides/ai-workflow-and-tools.md) | MCP setups, tool list, model comparison, Roblox limits cheat sheet |
+
 ## Status
 
 - [x] Catalog of all 107 videos
-- [ ] Transcripts: **blocked in the cloud.** YouTube blocks cloud servers ("confirm you're not a bot"), so captions have to be downloaded from a home computer. See below.
-- [ ] Per-video notes
-- [ ] Topic guides
+- [x] Transcripts + notes for the **8 newest long-form videos**
+- [ ] Remaining 9 long-form videos and 90 Shorts: rerun the download (below) and upload again
+- [x] Topic guides, which get updated as more notes come in
 
 ## Getting the transcripts (run on your own computer)
 
-1. Install yt-dlp: `pip install -U yt-dlp` (or download `yt-dlp.exe` from its GitHub releases page on Windows).
+1. Install yt-dlp. On Windows: `winget install yt-dlp.yt-dlp`, then open a new terminal. Elsewhere: `pip install -U yt-dlp`.
 2. From the repo root, run `tools/fetch_transcripts.sh`. On Windows, run the `yt-dlp ...` command inside it on one line in PowerShell.
 3. Commit and push `transcripts/raw/`.
 

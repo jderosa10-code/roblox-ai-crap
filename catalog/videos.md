@@ -1,19 +1,19 @@
 # YorusDevs video catalog
 
-Source: https://www.youtube.com/@yorusdevs. Captured 2026-11-28 (newest first).
+Source: https://www.youtube.com/@yorusdevs. Captured 2026-11-28 (newest first). **8/107 videos have notes.**
 
 ## Long-form videos (17)
 
 | # | Title | Length | Views | Transcript | Notes |
 |---|---|---|---|---|---|
-| 1 | [Make the most REALISTIC Roblox games with AI](https://www.youtube.com/watch?v=fE1D4aqGnn4) | 11:44 | 6700 | ☐ | ☐ |
-| 2 | [Make the best AI stylized 3D MAPS for Roblox or any game](https://www.youtube.com/watch?v=uwIY2SN4zoI) | 10:27 | 23000 | ☐ | ☐ |
-| 3 | [Best AI method for VISUAL EFFECTS for roblox or any game](https://www.youtube.com/watch?v=DKJsMwCeQRM) | 9:09 | 23000 | ☐ | ☐ |
-| 4 | [GPT Astra VS Fable 5.2 for Gamedevs](https://www.youtube.com/watch?v=tbiq8r69Xm4) | 7:37 | 11000 | ☐ | ☐ |
-| 5 | [Make Viral Roblox Thumbnails With AI (Yorusphoto release)](https://www.youtube.com/watch?v=u5ig8f1Nzyg) | 12:08 | 4400 | ☐ | ☐ |
-| 6 | [Roblox's New AI vs NVIDIA's FREE AI Animations](https://www.youtube.com/watch?v=pfxclxnZYxs) | 8:17 | 35000 | ☐ | ☐ |
-| 7 | [Claude made EVERY ANIMATION in my horror ROBLOX game](https://www.youtube.com/watch?v=4uufrxxUajs) | 8:58 | 9500 | ☐ | ☐ |
-| 8 | [Fable 5.2 Is CRAZY for Game UI](https://www.youtube.com/watch?v=e3U3lJDftOQ) | 10:07 | 7500 | ☐ | ☐ |
+| 1 | [Make the most REALISTIC Roblox games with AI](https://www.youtube.com/watch?v=fE1D4aqGnn4) | 11:44 | 6700 | [✅](../transcripts/fE1D4aqGnn4.txt) | [✅](../notes/fE1D4aqGnn4-realistic-roblox-graphics-27-steps.md) |
+| 2 | [Make the best AI stylized 3D MAPS for Roblox or any game](https://www.youtube.com/watch?v=uwIY2SN4zoI) | 10:27 | 23000 | [✅](../transcripts/uwIY2SN4zoI.txt) | [✅](../notes/uwIY2SN4zoI-ai-stylized-3d-maps-desert-town.md) |
+| 3 | [Best AI method for VISUAL EFFECTS for roblox or any game](https://www.youtube.com/watch?v=DKJsMwCeQRM) | 9:09 | 23000 | [✅](../transcripts/DKJsMwCeQRM.txt) | [✅](../notes/DKJsMwCeQRM-ai-vfx-unreal-niagara-to-roblox.md) |
+| 4 | [GPT Astra VS Fable 5.2 for Gamedevs](https://www.youtube.com/watch?v=tbiq8r69Xm4) | 7:37 | 11000 | [✅](../transcripts/tbiq8r69Xm4.txt) | [✅](../notes/tbiq8r69Xm4-gpt-astra-vs-fable-for-gamedevs.md) |
+| 5 | [Make Viral Roblox Thumbnails With AI (Yorusphoto release)](https://www.youtube.com/watch?v=u5ig8f1Nzyg) | 12:08 | 4400 | [✅](../transcripts/u5ig8f1Nzyg.txt) | [✅](../notes/u5ig8f1Nzyg-yorusphoto-thumbnails-flipbooks-ui.md) |
+| 6 | [Roblox's New AI vs NVIDIA's FREE AI Animations](https://www.youtube.com/watch?v=pfxclxnZYxs) | 8:17 | 35000 | [✅](../transcripts/pfxclxnZYxs.txt) | [✅](../notes/pfxclxnZYxs-roblox-ai-vs-nvidia-kimodo-animations.md) |
+| 7 | [Claude made EVERY ANIMATION in my horror ROBLOX game](https://www.youtube.com/watch?v=4uufrxxUajs) | 8:58 | 9500 | [✅](../transcripts/4uufrxxUajs.txt) | [✅](../notes/4uufrxxUajs-ai-video-mocap-monster-animations.md) |
+| 8 | [Fable 5.2 Is CRAZY for Game UI](https://www.youtube.com/watch?v=e3U3lJDftOQ) | 10:07 | 7500 | [✅](../transcripts/e3U3lJDftOQ.txt) | [✅](../notes/e3U3lJDftOQ-ai-game-ui-layers.md) |
 | 9 | [Make Roblox game trailers with AI](https://www.youtube.com/watch?v=1v87Baic6Dc) | 8:31 | 5700 | ☐ | ☐ |
 | 10 | [Fable 5.2 is insane for Roblox and AAA game developers](https://www.youtube.com/watch?v=lnAsAGTUVdI) | 9:22 | 22000 | ☐ | ☐ |
 | 11 | [Claude is Crazy at making GAME SOUND EFFECTS](https://www.youtube.com/watch?v=i-3U2GPSVVk) | 8:09 | 6500 | ☐ | ☐ |

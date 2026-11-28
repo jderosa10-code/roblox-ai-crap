@@ -6,8 +6,8 @@
   "duration_s": 704,
   "views": 6700,
   "url": "https://www.youtube.com/watch?v=fE1D4aqGnn4",
-  "transcript": false,
-  "notes": false
+  "transcript": true,
+  "notes": "fE1D4aqGnn4-realistic-roblox-graphics-27-steps.md"
  },
  {
   "id": "uwIY2SN4zoI",
@@ -16,8 +16,8 @@
   "duration_s": 627,
   "views": 23000,
   "url": "https://www.youtube.com/watch?v=uwIY2SN4zoI",
-  "transcript": false,
-  "notes": false
+  "transcript": true,
+  "notes": "uwIY2SN4zoI-ai-stylized-3d-maps-desert-town.md"
  },
  {
   "id": "DKJsMwCeQRM",
@@ -26,8 +26,8 @@
   "duration_s": 549,
   "views": 23000,
   "url": "https://www.youtube.com/watch?v=DKJsMwCeQRM",
-  "transcript": false,
-  "notes": false
+  "transcript": true,
+  "notes": "DKJsMwCeQRM-ai-vfx-unreal-niagara-to-roblox.md"
  },
  {
   "id": "tbiq8r69Xm4",
@@ -36,8 +36,8 @@
   "duration_s": 457,
   "views": 11000,
   "url": "https://www.youtube.com/watch?v=tbiq8r69Xm4",
-  "transcript": false,
-  "notes": false
+  "transcript": true,
+  "notes": "tbiq8r69Xm4-gpt-astra-vs-fable-for-gamedevs.md"
  },
  {
   "id": "u5ig8f1Nzyg",
@@ -46,8 +46,8 @@
   "duration_s": 728,
   "views": 4400,
   "url": "https://www.youtube.com/watch?v=u5ig8f1Nzyg",
-  "transcript": false,
-  "notes": false
+  "transcript": true,
+  "notes": "u5ig8f1Nzyg-yorusphoto-thumbnails-flipbooks-ui.md"
  },
  {
   "id": "pfxclxnZYxs",
@@ -56,8 +56,8 @@
   "duration_s": 497,
   "views": 35000,
   "url": "https://www.youtube.com/watch?v=pfxclxnZYxs",
-  "transcript": false,
-  "notes": false
+  "transcript": true,
+  "notes": "pfxclxnZYxs-roblox-ai-vs-nvidia-kimodo-animations.md"
  },
  {
   "id": "4uufrxxUajs",
@@ -66,8 +66,8 @@
   "duration_s": 538,
   "views": 9500,
   "url": "https://www.youtube.com/watch?v=4uufrxxUajs",
-  "transcript": false,
-  "notes": false
+  "transcript": true,
+  "notes": "4uufrxxUajs-ai-video-mocap-monster-animations.md"
  },
  {
   "id": "e3U3lJDftOQ",
@@ -76,8 +76,8 @@
   "duration_s": 607,
   "views": 7500,
   "url": "https://www.youtube.com/watch?v=e3U3lJDftOQ",
-  "transcript": false,
-  "notes": false
+  "transcript": true,
+  "notes": "e3U3lJDftOQ-ai-game-ui-layers.md"
  },
  {
   "id": "1v87Baic6Dc",
@@ -87,7 +87,7 @@
   "views": 5700,
   "url": "https://www.youtube.com/watch?v=1v87Baic6Dc",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "lnAsAGTUVdI",
@@ -97,7 +97,7 @@
   "views": 22000,
   "url": "https://www.youtube.com/watch?v=lnAsAGTUVdI",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "i-3U2GPSVVk",
@@ -107,7 +107,7 @@
   "views": 6500,
   "url": "https://www.youtube.com/watch?v=i-3U2GPSVVk",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "GnIqtCwMmdw",
@@ -117,7 +117,7 @@
   "views": 2900,
   "url": "https://www.youtube.com/watch?v=GnIqtCwMmdw",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "7VQpF5ERE0M",
@@ -127,7 +127,7 @@
   "views": 37000,
   "url": "https://www.youtube.com/watch?v=7VQpF5ERE0M",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "X8L-mP92zcA",
@@ -137,7 +137,7 @@
   "views": 133000,
   "url": "https://www.youtube.com/watch?v=X8L-mP92zcA",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "Ba0kl4rTOLo",
@@ -147,7 +147,7 @@
   "views": 11000,
   "url": "https://www.youtube.com/watch?v=Ba0kl4rTOLo",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "FA_d0M3-Onw",
@@ -157,7 +157,7 @@
   "views": 8500,
   "url": "https://www.youtube.com/watch?v=FA_d0M3-Onw",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "LWx1TePJU84",
@@ -167,7 +167,7 @@
   "views": 19000,
   "url": "https://www.youtube.com/watch?v=LWx1TePJU84",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "Sd9Gu7yWfe8",
@@ -177,7 +177,7 @@
   "views": 490,
   "url": "https://www.youtube.com/shorts/Sd9Gu7yWfe8",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "EoMbOcsdeg4",
@@ -187,7 +187,7 @@
   "views": 118,
   "url": "https://www.youtube.com/shorts/EoMbOcsdeg4",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "gEATD-7tU1g",
@@ -197,7 +197,7 @@
   "views": 135,
   "url": "https://www.youtube.com/shorts/gEATD-7tU1g",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "-Sl1ith0eq0",
@@ -207,7 +207,7 @@
   "views": 327,
   "url": "https://www.youtube.com/shorts/-Sl1ith0eq0",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "jCa-4x8xdmE",
@@ -217,7 +217,7 @@
   "views": 203,
   "url": "https://www.youtube.com/shorts/jCa-4x8xdmE",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "spyfeYvNOU8",
@@ -227,7 +227,7 @@
   "views": 757,
   "url": "https://www.youtube.com/shorts/spyfeYvNOU8",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "deWh_D72EmM",
@@ -237,7 +237,7 @@
   "views": 106,
   "url": "https://www.youtube.com/shorts/deWh_D72EmM",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "G73KbIX3Dh4",
@@ -247,7 +247,7 @@
   "views": 374,
   "url": "https://www.youtube.com/shorts/G73KbIX3Dh4",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "oerwXHXXbNo",
@@ -257,7 +257,7 @@
   "views": 181,
   "url": "https://www.youtube.com/shorts/oerwXHXXbNo",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "z-Mki-YoRr4",
@@ -267,7 +267,7 @@
   "views": 277,
   "url": "https://www.youtube.com/shorts/z-Mki-YoRr4",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "ns_nlZDpdE4",
@@ -277,7 +277,7 @@
   "views": 329,
   "url": "https://www.youtube.com/shorts/ns_nlZDpdE4",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "u4GxlB_oaP0",
@@ -287,7 +287,7 @@
   "views": 187,
   "url": "https://www.youtube.com/shorts/u4GxlB_oaP0",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "iUzPbAWW2Lg",
@@ -297,7 +297,7 @@
   "views": 572,
   "url": "https://www.youtube.com/shorts/iUzPbAWW2Lg",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "zrTz0AAoXDU",
@@ -307,7 +307,7 @@
   "views": 1300,
   "url": "https://www.youtube.com/shorts/zrTz0AAoXDU",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "T0m987-468Q",
@@ -317,7 +317,7 @@
   "views": 328,
   "url": "https://www.youtube.com/shorts/T0m987-468Q",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "MIXTBGnehgk",
@@ -327,7 +327,7 @@
   "views": 347,
   "url": "https://www.youtube.com/shorts/MIXTBGnehgk",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "HWFF-u-3_i8",
@@ -337,7 +337,7 @@
   "views": 559,
   "url": "https://www.youtube.com/shorts/HWFF-u-3_i8",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "Ym93xvMXQws",
@@ -347,7 +347,7 @@
   "views": 248,
   "url": "https://www.youtube.com/shorts/Ym93xvMXQws",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "BMWyGs9hh_Q",
@@ -357,7 +357,7 @@
   "views": 328,
   "url": "https://www.youtube.com/shorts/BMWyGs9hh_Q",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "MhM0eq43Cgs",
@@ -367,7 +367,7 @@
   "views": 628,
   "url": "https://www.youtube.com/shorts/MhM0eq43Cgs",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "xwinT7_iUaE",
@@ -377,7 +377,7 @@
   "views": 151,
   "url": "https://www.youtube.com/shorts/xwinT7_iUaE",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "yH7_TIZKA1A",
@@ -387,7 +387,7 @@
   "views": 315,
   "url": "https://www.youtube.com/shorts/yH7_TIZKA1A",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "u_Z-I3zfE58",
@@ -397,7 +397,7 @@
   "views": 272,
   "url": "https://www.youtube.com/shorts/u_Z-I3zfE58",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "SEQQRCiKifo",
@@ -407,7 +407,7 @@
   "views": 381,
   "url": "https://www.youtube.com/shorts/SEQQRCiKifo",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "SA88SShqx18",
@@ -417,7 +417,7 @@
   "views": 201,
   "url": "https://www.youtube.com/shorts/SA88SShqx18",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "JzeFDdycHYc",
@@ -427,7 +427,7 @@
   "views": 836,
   "url": "https://www.youtube.com/shorts/JzeFDdycHYc",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "yy63uqSC0nA",
@@ -437,7 +437,7 @@
   "views": 289,
   "url": "https://www.youtube.com/shorts/yy63uqSC0nA",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "3nencsyV3AQ",
@@ -447,7 +447,7 @@
   "views": 528,
   "url": "https://www.youtube.com/shorts/3nencsyV3AQ",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "zreSOtxBBvg",
@@ -457,7 +457,7 @@
   "views": 158,
   "url": "https://www.youtube.com/shorts/zreSOtxBBvg",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "27_CPgyoZWo",
@@ -467,7 +467,7 @@
   "views": 612,
   "url": "https://www.youtube.com/shorts/27_CPgyoZWo",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "gHk1lWq4wd8",
@@ -477,7 +477,7 @@
   "views": 93,
   "url": "https://www.youtube.com/shorts/gHk1lWq4wd8",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "x6qEJY18nbg",
@@ -487,7 +487,7 @@
   "views": 875,
   "url": "https://www.youtube.com/shorts/x6qEJY18nbg",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "tPs3gvUIofs",
@@ -497,7 +497,7 @@
   "views": 340,
   "url": "https://www.youtube.com/shorts/tPs3gvUIofs",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "2SpPjADYiJY",
@@ -507,7 +507,7 @@
   "views": 734,
   "url": "https://www.youtube.com/shorts/2SpPjADYiJY",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "v-RXpWSjSnU",
@@ -517,7 +517,7 @@
   "views": 93,
   "url": "https://www.youtube.com/shorts/v-RXpWSjSnU",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "VBVvUkoviYo",
@@ -527,7 +527,7 @@
   "views": 583,
   "url": "https://www.youtube.com/shorts/VBVvUkoviYo",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "-Y3xxBh2XYs",
@@ -537,7 +537,7 @@
   "views": 1000,
   "url": "https://www.youtube.com/shorts/-Y3xxBh2XYs",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "uQx241xlunQ",
@@ -547,7 +547,7 @@
   "views": 1100,
   "url": "https://www.youtube.com/shorts/uQx241xlunQ",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "IDcocJlGa0I",
@@ -557,7 +557,7 @@
   "views": 254,
   "url": "https://www.youtube.com/shorts/IDcocJlGa0I",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "5KVwnI5Iqtw",
@@ -567,7 +567,7 @@
   "views": 520,
   "url": "https://www.youtube.com/shorts/5KVwnI5Iqtw",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "RofoyVZCf_w",
@@ -577,7 +577,7 @@
   "views": 1100,
   "url": "https://www.youtube.com/shorts/RofoyVZCf_w",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "wNMBXza8dcY",
@@ -587,7 +587,7 @@
   "views": 1200,
   "url": "https://www.youtube.com/shorts/wNMBXza8dcY",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "uGYxyMMhD6Q",
@@ -597,7 +597,7 @@
   "views": 262,
   "url": "https://www.youtube.com/shorts/uGYxyMMhD6Q",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "YLhsFRNWr5Y",
@@ -607,7 +607,7 @@
   "views": 295,
   "url": "https://www.youtube.com/shorts/YLhsFRNWr5Y",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "Kai_Uky5xi8",
@@ -617,7 +617,7 @@
   "views": 138,
   "url": "https://www.youtube.com/shorts/Kai_Uky5xi8",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "Joot-ZleBUE",
@@ -627,7 +627,7 @@
   "views": 105,
   "url": "https://www.youtube.com/shorts/Joot-ZleBUE",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "KV4EtfHO61Q",
@@ -637,7 +637,7 @@
   "views": 140,
   "url": "https://www.youtube.com/shorts/KV4EtfHO61Q",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "ZhJD0Tko0oA",
@@ -647,7 +647,7 @@
   "views": 104,
   "url": "https://www.youtube.com/shorts/ZhJD0Tko0oA",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "h2TdRyQDiyw",
@@ -657,7 +657,7 @@
   "views": 83,
   "url": "https://www.youtube.com/shorts/h2TdRyQDiyw",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "Bpy8uKPuP7s",
@@ -667,7 +667,7 @@
   "views": 114,
   "url": "https://www.youtube.com/shorts/Bpy8uKPuP7s",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "5YfjGtFqe_8",
@@ -677,7 +677,7 @@
   "views": 207,
   "url": "https://www.youtube.com/shorts/5YfjGtFqe_8",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "d-iPhO8xAQ0",
@@ -687,7 +687,7 @@
   "views": 154,
   "url": "https://www.youtube.com/shorts/d-iPhO8xAQ0",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "3XOnpHGxPCI",
@@ -697,7 +697,7 @@
   "views": 124,
   "url": "https://www.youtube.com/shorts/3XOnpHGxPCI",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "L_aOgZ-JgHY",
@@ -707,7 +707,7 @@
   "views": 214,
   "url": "https://www.youtube.com/shorts/L_aOgZ-JgHY",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "k4eqQNe5ipU",
@@ -717,7 +717,7 @@
   "views": 258,
   "url": "https://www.youtube.com/shorts/k4eqQNe5ipU",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "r2YHNT-DcOo",
@@ -727,7 +727,7 @@
   "views": 175,
   "url": "https://www.youtube.com/shorts/r2YHNT-DcOo",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "n1BJ_H0AzUM",
@@ -737,7 +737,7 @@
   "views": 267,
   "url": "https://www.youtube.com/shorts/n1BJ_H0AzUM",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "aje9Sbw-PuY",
@@ -747,7 +747,7 @@
   "views": 149,
   "url": "https://www.youtube.com/shorts/aje9Sbw-PuY",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "JVoMDAy2Y24",
@@ -757,7 +757,7 @@
   "views": 200,
   "url": "https://www.youtube.com/shorts/JVoMDAy2Y24",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "gr0pnIOg2EU",
@@ -767,7 +767,7 @@
   "views": 942,
   "url": "https://www.youtube.com/shorts/gr0pnIOg2EU",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "MEmnTrDoF6A",
@@ -777,7 +777,7 @@
   "views": 189,
   "url": "https://www.youtube.com/shorts/MEmnTrDoF6A",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "q7Ek5Jz3h00",
@@ -787,7 +787,7 @@
   "views": 278,
   "url": "https://www.youtube.com/shorts/q7Ek5Jz3h00",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "XgEFq8_gcTE",
@@ -797,7 +797,7 @@
   "views": 353,
   "url": "https://www.youtube.com/shorts/XgEFq8_gcTE",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "addGa_866SI",
@@ -807,7 +807,7 @@
   "views": 169,
   "url": "https://www.youtube.com/shorts/addGa_866SI",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "7KWrCt4uabg",
@@ -817,7 +817,7 @@
   "views": 649,
   "url": "https://www.youtube.com/shorts/7KWrCt4uabg",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "3MaFxpxrwjA",
@@ -827,7 +827,7 @@
   "views": 161,
   "url": "https://www.youtube.com/shorts/3MaFxpxrwjA",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "hL_Bzc9M8VY",
@@ -837,7 +837,7 @@
   "views": 238,
   "url": "https://www.youtube.com/shorts/hL_Bzc9M8VY",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "ySRFioXUZ4Y",
@@ -847,7 +847,7 @@
   "views": 47,
   "url": "https://www.youtube.com/shorts/ySRFioXUZ4Y",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "GAkaVJm2Oqs",
@@ -857,7 +857,7 @@
   "views": 168,
   "url": "https://www.youtube.com/shorts/GAkaVJm2Oqs",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "fstLc9Q8hWs",
@@ -867,7 +867,7 @@
   "views": 245,
   "url": "https://www.youtube.com/shorts/fstLc9Q8hWs",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "vpJPq1r_FQY",
@@ -877,7 +877,7 @@
   "views": 246,
   "url": "https://www.youtube.com/shorts/vpJPq1r_FQY",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "q3Kyu83m-V8",
@@ -887,7 +887,7 @@
   "views": 155,
   "url": "https://www.youtube.com/shorts/q3Kyu83m-V8",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "JQLW3U0H_tE",
@@ -897,7 +897,7 @@
   "views": 139,
   "url": "https://www.youtube.com/shorts/JQLW3U0H_tE",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "XZgTeS90FZc",
@@ -907,7 +907,7 @@
   "views": 993,
   "url": "https://www.youtube.com/shorts/XZgTeS90FZc",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "lMCOS7qwNwE",
@@ -917,7 +917,7 @@
   "views": 534,
   "url": "https://www.youtube.com/shorts/lMCOS7qwNwE",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "9X8QrXC3X2o",
@@ -927,7 +927,7 @@
   "views": 1400,
   "url": "https://www.youtube.com/shorts/9X8QrXC3X2o",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "LvTszw2eo30",
@@ -937,7 +937,7 @@
   "views": 1100,
   "url": "https://www.youtube.com/shorts/LvTszw2eo30",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "gfxDSGIgbHE",
@@ -947,7 +947,7 @@
   "views": 1100,
   "url": "https://www.youtube.com/shorts/gfxDSGIgbHE",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "c8a0dK9aKWU",
@@ -957,7 +957,7 @@
   "views": 1300,
   "url": "https://www.youtube.com/shorts/c8a0dK9aKWU",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "CncVxtBESzA",
@@ -967,7 +967,7 @@
   "views": 1400,
   "url": "https://www.youtube.com/shorts/CncVxtBESzA",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "kADgAtJTmBY",
@@ -977,7 +977,7 @@
   "views": 795,
   "url": "https://www.youtube.com/shorts/kADgAtJTmBY",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "4IxgSDdMoE8",
@@ -987,7 +987,7 @@
   "views": 1400,
   "url": "https://www.youtube.com/shorts/4IxgSDdMoE8",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "5dOzXfYSn4M",
@@ -997,7 +997,7 @@
   "views": 1400,
   "url": "https://www.youtube.com/shorts/5dOzXfYSn4M",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "YGVhwTPapyA",
@@ -1007,7 +1007,7 @@
   "views": 1300,
   "url": "https://www.youtube.com/shorts/YGVhwTPapyA",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "CyNuq9hJ3EA",
@@ -1017,7 +1017,7 @@
   "views": 1200,
   "url": "https://www.youtube.com/shorts/CyNuq9hJ3EA",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "tbR0shqM8B0",
@@ -1027,7 +1027,7 @@
   "views": 1200,
   "url": "https://www.youtube.com/shorts/tbR0shqM8B0",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "_ln8ljgJB1o",
@@ -1037,7 +1037,7 @@
   "views": 1600,
   "url": "https://www.youtube.com/shorts/_ln8ljgJB1o",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "7FtIaGA4jUg",
@@ -1047,7 +1047,7 @@
   "views": 1200,
   "url": "https://www.youtube.com/shorts/7FtIaGA4jUg",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "1ClLU5z9Xe0",
@@ -1057,7 +1057,7 @@
   "views": 1400,
   "url": "https://www.youtube.com/shorts/1ClLU5z9Xe0",
   "transcript": false,
-  "notes": false
+  "notes": null
  },
  {
   "id": "id5MIyAycuE",
@@ -1067,6 +1067,6 @@
   "views": 1500,
   "url": "https://www.youtube.com/shorts/id5MIyAycuE",
   "transcript": false,
-  "notes": false
+  "notes": null
  }
 ]
