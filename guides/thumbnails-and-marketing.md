@@ -1,6 +1,6 @@
 # Thumbnails & marketing
 
-Source: [YorusPhoto thumbnails](../notes/u5ig8f1Nzyg-yorusphoto-thumbnails-flipbooks-ui.md)
+Sources: [YorusPhoto thumbnails](../notes/u5ig8f1Nzyg-yorusphoto-thumbnails-flipbooks-ui.md), [viral sword game devlog](../notes/LWx1TePJU84-viral-sword-game-made-with-ai.md), [sound effects](../notes/i-3U2GPSVVk-ai-game-sound-effects.md)
 
 ## Thumbnail recipe
 1. Take a Studio screenshot of a dramatic moment.
@@ -13,3 +13,11 @@ Source: [YorusPhoto thumbnails](../notes/u5ig8f1Nzyg-yorusphoto-thumbnails-flipb
 
 ## Roblox rule
 Don't show gameplay or UI that isn't actually in the game.
+
+## Promotion the creator used
+- **Trailers:** including one fully AI-made (a video model animates still frames). Trailer frames came from Nano Banana on Replicate (about $0.05 per image).
+- **Automated short-form posting:** an AI records gameplay, cuts clips, writes captions and posts 3–4 a day to TikTok, Instagram, YouTube and X.
+- A Discord community.
+
+## Reality check
+First game: about 63k video views and about 1.1k game visits, and it didn't go viral. AI speeds up production; the game idea and creativity decide success.

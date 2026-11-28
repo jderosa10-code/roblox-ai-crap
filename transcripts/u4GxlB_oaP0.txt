@@ -1,0 +1,2 @@
+[0:00] My AI made this whole town breakable for my FPS game. Under all that paint there's a box map. Every wall, column, floor, and stair is a box with its own health. A rocket hurts everything near it. When a wall runs out of health it's gone and if nothing holds a floor up anymore it falls.
+[0:18] Every painted piece is tied to the box under it, so when the box breaks the painting breaks with it. And with my explosion effects it looks like this. >>

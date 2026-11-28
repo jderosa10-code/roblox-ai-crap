@@ -1,0 +1,2 @@
+[0:00] Want to make Roblox animations with AI? Here's the new meta. Every move this monster makes in my Roblox game started as an AI video. No mocap suit and no animator, just two AI videos of him from two cameras. Free motion capture tools turned them into real 3D movement that goes on his
+[0:19] skeleton and into the game. His 12 clips became the 14 moves the game needs, like his walk, his overhead swing, and his jump down.

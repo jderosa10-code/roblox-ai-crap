@@ -1,0 +1,2 @@
+[0:00] This is the whole UI of my new Roblox game, made with AI. Buying something asks you first, then the gold goes down. Your equipment, the upgrades, the store, and the settings. Then the run. Your health, your stamina,
+[0:21] your items, and your lighter. And when you go down, a teammate can stand you up or you use an auto revive. And on a phone, every key turns into a button you can tap.

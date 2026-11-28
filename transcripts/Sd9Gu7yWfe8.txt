@@ -1,0 +1,2 @@
+[0:00] My AI fixed my broken Roblox road paint with one setting. And this is the plain import. No changes at all. Now look at the crosswalks. They're cyan. Step one, render fidelity. From far away, Roblox simplifies big meshes to save work, and the road paint is one huge mesh, so it gets thinned out and
+[0:18] the sky shows through. Set it to precise and they're back. Tell your AI set render fidelity to precise on every part of the map.

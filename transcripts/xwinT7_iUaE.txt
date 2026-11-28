@@ -1,0 +1,3 @@
+[0:00] AI made my whole Roblox game UI, every piece on its own layer. So I took my map's concept art and treated it like the player's screen. First, the style. In Codex's images tab, click add image and attach your UI concepts, up to four. Now, everything matches your game. Then, one selection
+[0:19] per piece. The health and stamina bars, the location, the gems, the lighter with its fuel, the hotbar, and the key prompts. Each one lands as its own transparent layer, ready for Roblox. If a piece comes out too small, ask for it filling most of the frame, as big as
+[0:37] in your concept. Then I animated each piece with the same GIF button. The bars pulse, the lighter flickers, and the hotbar glints. That's clean.

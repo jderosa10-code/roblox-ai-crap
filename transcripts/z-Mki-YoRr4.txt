@@ -1,0 +1,4 @@
+[0:00] This is the trick my AI uses to get unreal effects into Roblox. But here's the problem. Effects are see-through, and a camera can't film see-through. So it films every frame twice, once on black, once on white. On black, the dark streaks disappear. On white, the soft glow disappears. But where the two
+[0:17] pictures are different, that's exactly how see-through that pixel is. So you get a perfect clean cutout on any background. So you tell your AI film every frame on black and on white and cut it out from where they differ. Then the frames go into sheets, 16
+[0:36] frames on one picture, 4x4. And Roblox flips through them on a particle like a flip book. So you tell your AI pack the frames into flip book sheets and play them on a particle in Roblox. The explosion is 48 frames. So three sheets one after the other. Looks sick.
+[0:55] >>

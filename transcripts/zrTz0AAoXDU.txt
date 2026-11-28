@@ -1,0 +1,4 @@
+[0:00] My AI made this energy wave for my Roblox game. These aren't Niagara, they're 3D. At first, a wave was one flat picture, and from behind, it was just a thin line. So I'm like, it needs to flash and change so it looks alive. So every piece of it switches to a new
+[0:18] shape every few frames. It doesn't bounce, it flashes. And around it, the sub effects, shock rings, dust, wind lines, and sparks. That's what makes it feel 3D. Then the head, I'm like, it needs a shield in front like an arrowhead. So my AI built six glass shields in 3D with a
+[0:38] script and Blender. Then a white hot ball behind the shield and a glowing source at the hands so it never starts with a flat end. So you tell your AI, make every piece flash, add sub effects around it and build a 3D shield for its head. Its textures are painted with real brush
+[0:56] strokes in Yora's photo, the energy wave, and the ice wave with a crystal in its head that freezes the floor and leaves a mist.

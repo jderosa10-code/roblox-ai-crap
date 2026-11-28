@@ -20,8 +20,10 @@ Notes on every video and Short from the [YorusDevs](https://www.youtube.com/@yor
 |---|---|
 | [Lighting & realism](guides/lighting-and-realism.md) | Realistic and stylized lighting checklists, Roblox lighting limits |
 | [Maps & environments](guides/maps-and-environments.md) | Gray-boxing, bot playtests, code-built pieces, hiding map edges, destruction |
-| [VFX](guides/vfx.md) | Unreal Niagara bakes, flipbooks, anime effect style, timing |
-| [Animation](guides/animation.md) | Roblox Prompt-to-Animation, NVIDIA Kimodo, AI-video mocap, retargeting |
+| [VFX](guides/vfx.md) | AI-drawn white-layer effects, Unreal Niagara bakes, flipbooks, anime style, timing |
+| [Animation](guides/animation.md) | Retargeting Unreal animations, FreeMoCap, Roblox Prompt-to-Animation, NVIDIA Kimodo, AI-video mocap |
+| [3D models & assets](guides/3d-models-and-assets.md) | Concept art tips, Blender code-built models vs image-to-3D, brush-stroke texturing, outfits |
+| [Sound & music](guides/sound-and-music.md) | AI SFX via fal/Replicate APIs, cleanup, Roblox upload, local AI music |
 | [Game UI](guides/game-ui.md) | Layered UI, 9-slice, timing tables, AI drawing vs image models |
 | [Thumbnails & marketing](guides/thumbnails-and-marketing.md) | Screenshot-to-thumbnail, inpainting, Roblox thumbnail rules |
 | [AI workflow & tools](guides/ai-workflow-and-tools.md) | MCP setups, tool list, model comparison, Roblox limits cheat sheet |
@@ -29,9 +31,10 @@ Notes on every video and Short from the [YorusDevs](https://www.youtube.com/@yor
 ## Status
 
 - [x] Catalog of all 107 videos
-- [x] Transcripts + notes for the **8 newest long-form videos**
-- [ ] Remaining 9 long-form videos and 90 Shorts: rerun the download (below) and upload again
-- [x] Topic guides, which get updated as more notes come in
+- [x] Transcripts + notes for **14 of 17 long-form videos**
+- [ ] 3 long-form videos left: game trailers, game OST, 232 swords
+- [x] Topic guides (9), updated as notes come in
+- Shorts are out of scope (raw files from them are kept in `transcripts/raw/` but not written up)
 
 ## Getting the transcripts (run on your own computer)
 

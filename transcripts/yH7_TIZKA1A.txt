@@ -1,0 +1,3 @@
+[0:00] Codex made this fire burst flipbook for my Roblox game from one prompt. In the images tab, tick animation and transparent. Pick 16 frames and describe your effect. A fire burst, a sword slash, an exit portal. About a minute later, the frames come in as layers. Quick honesty, my
+[0:17] account never got a real gift back. Codex drew the frames as one sheet and Joris Photo cut it into frames for me. Same result, though. Then the animation preview opens. The gift plays on the left and on the right the flipbook sheet it'll make with the frame on show lit up. Then pick Roblox 4x4 and make flipbook
+[0:38] sheet. 16 frames, one image. In Studio, put it on a particle emitter, set the flipbook layout to 4x4 and it plays.

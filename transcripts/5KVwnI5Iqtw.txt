@@ -1,0 +1,3 @@
+[0:00] My Roblox game films its own trailer. Nobody's holding a controller. Nobody plays the game. Your AI writes a director that runs inside it. A scene is a small program where the camera goes, who stands where, and what they do on which bar. The fighters are copies only my screen can see. So they hit exactly
+[0:18] what the script says, every single take. Here's a new scene written just for this video. I asked for this. And that's the game playing it. A low flight down the road and on the next bar, one clean cut. All together, that's over 8,000 lines of code just for trailers. I didn't write
+[0:38] one of them. You tell your AI, write this as a trailer scene in my game with its own camera and copies of my characters on the bars from my shot list.

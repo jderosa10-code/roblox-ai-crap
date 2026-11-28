@@ -1,0 +1,4 @@
+[0:00] This is how my AI hides the edge of my map. From a roof, you could see the end of the world, just empty gray. So first, a wall all the way around the town. Then the sky. My AI painted it as one big picture, stroke by stroke, then cut it into six faces like
+[0:17] a box. And the first time in Roblox, every cloud on the edges got sliced in half. Roblox puts two of the faces on the other side and turns the top, so it swapped them and turned it back. Now it's seamless.
+[0:34] Behind the wall, 12 painted backgrounds, far towns, a fortress on a hill, and hills, like flat sets in a theater. And the last trick, a sandstorm. Rows of painted sand sliding in front of the empty space with dust puffs. So from every roof, the town just
+[0:52] keeps going.

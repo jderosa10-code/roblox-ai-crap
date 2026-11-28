@@ -1,0 +1,3 @@
+[0:00] My AI tested my FPS map with 24 bots before making it pretty. We built it as plain gray boxes and let bots play it. In the first match, all 24 bots ran down the same street. So we gave them lanes. Then we timed every route and checked every long
+[0:17] sideline. One team reached the middle two seconds faster, so we moved one of their lanes two squares over. That's how you make a map fair before you make it pretty. So you tell your AI, plan the map on a grid, build it as plain boxes, and test
+[0:36] it with bots before you make anything nice.

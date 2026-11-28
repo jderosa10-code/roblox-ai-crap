@@ -1,0 +1,3 @@
+[0:00] My first AI-generated trailer looked terrible. Here's what helped fix it. And here is my version without preloading. People are floating in the void because the location loaded too late. Someone is cutting down ships that never appeared, while another is running on the spot. Your AI doesn't feel it.
+[0:18] He can't watch videos the way you can. So you look at it and say it's wrong. The main solution: before the actual recording, the entire trailer is played once on a black screen in silence. So every sword, every room, every texture has already been rendered before the camera shows them.
+[0:36] You tell your AI to download everything from scratch . Play the entire trailer on the loading screen, then play it for real.

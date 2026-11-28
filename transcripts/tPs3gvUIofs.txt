@@ -1,0 +1,3 @@
+[0:00] GPT's new image model made every layer of this UI. Then Codex found the loophole. Method two, the AI doesn't draw at all. GPT's new image model makes every picture one layer at a time. Claude wrote 370 prompts, one for every layer and one for how each one moves. Codex made the
+[0:19] pictures. A key picture of the whole piece first, then the solid parts on a clear background, then the light on pure black so the game can color it. And because every layer is its own picture, each one can get its own properties, its own color, its own glow, its own movement. And the GIFs, the
+[0:37] image tool couldn't make them there. So Codex wrote code that builds them from its own pictures frame by frame. Bro found a loophole.

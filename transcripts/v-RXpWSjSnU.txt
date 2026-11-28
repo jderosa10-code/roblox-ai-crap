@@ -1,0 +1,2 @@
+[0:00] Want to use AI to make UI like this? Here's the trick. Nothing is one finished picture. A card is 10 pictures stacked. The glow outside it, the dark glass, the color, the folds, the edge light, a glow behind the item, the item, a tiny reflection, the outline, and a gold line under it.
+[0:16] So every layer can move on its own. The glow breathes, a light runs around the edge, and a shine slides across.
