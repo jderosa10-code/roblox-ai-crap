@@ -1,0 +1,452 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 35600,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 200,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "This"
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " how",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Fable",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " 5.2",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " builds",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " a town",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 2690,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2700,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "my"
+    }, {
+      "utf8": " game.",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " Every",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " brick,",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 5090,
+    "dDurationMs": 3410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 5100,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "every"
+    }, {
+      "utf8": " arch,",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " window",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " frame,",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 2760
+    } ]
+  }, {
+    "tStartMs": 8490,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 8500,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and"
+    }, {
+      "utf8": " inside",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " too.",
+      "tOffsetMs": 600
+    } ]
+  }, {
+    "tStartMs": 10390,
+    "dDurationMs": 1210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 10400,
+    "dDurationMs": 2500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Every"
+    }, {
+      "utf8": " room,",
+      "tOffsetMs": 300
+    } ]
+  }, {
+    "tStartMs": 11590,
+    "dDurationMs": 1310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 11600,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "every"
+    }, {
+      "utf8": " stair,",
+      "tOffsetMs": 200
+    } ]
+  }, {
+    "tStartMs": 12890,
+    "dDurationMs": 1520,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 12900,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "every"
+    }, {
+      "utf8": " gallery.",
+      "tOffsetMs": 300
+    } ]
+  }, {
+    "tStartMs": 14400,
+    "dDurationMs": 1700,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 14410,
+    "dDurationMs": 4090,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    }, {
+      "utf8": " And",
+      "tOffsetMs": 390
+    }, {
+      "utf8": " it's",
+      "tOffsetMs": 490
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 690
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 890
+    }, {
+      "utf8": " all",
+      "tOffsetMs": 1190
+    }, {
+      "utf8": " over",
+      "tOffsetMs": 1390
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1590
+    } ]
+  }, {
+    "tStartMs": 16090,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 16100,
+    "dDurationMs": 2400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "town."
+    } ]
+  }, {
+    "tStartMs": 18690,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 18700,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Same"
+    }, {
+      "utf8": " verdict.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " It's",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " a good",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " base.",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " It's",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " not",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 21190,
+    "dDurationMs": 1110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 21200,
+    "dDurationMs": 3035,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Fable."
+    } ]
+  }, {
+    "tStartMs": 22290,
+    "dDurationMs": 1945,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 22300,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " this",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " city",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " took",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " 6%",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 24225,
+    "dDurationMs": 2375,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 24235,
+    "dDurationMs": 4565,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    }, {
+      "utf8": " week.",
+      "tOffsetMs": 165
+    }, {
+      "utf8": " Fable's",
+      "tOffsetMs": 865
+    }, {
+      "utf8": " whole",
+      "tOffsetMs": 1165
+    }, {
+      "utf8": " town",
+      "tOffsetMs": 1465
+    }, {
+      "utf8": " just",
+      "tOffsetMs": 2065
+    } ]
+  }, {
+    "tStartMs": 26590,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 26600,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "its"
+    }, {
+      "utf8": " last",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " pass,",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " half",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 28790,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 28800,
+    "dDurationMs": 6800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Fable"
+    }, {
+      "utf8": " weeks",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " accounts.",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 1985
+    }, {
+      "utf8": " Way",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 31190,
+    "dDurationMs": 4410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 31200,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "better"
+    }, {
+      "utf8": " buildings,",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " way",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " more",
+      "tOffsetMs": 1399
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " week.",
+      "tOffsetMs": 2000
+    } ]
+  } ]
+}

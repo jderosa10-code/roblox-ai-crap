@@ -1,0 +1,318 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 29000,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 100,
+    "dDurationMs": 3200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "I"
+    }, {
+      "utf8": " got",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " make",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Fortnite",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " dance",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 1990,
+    "dDurationMs": 1310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2000,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "animations."
+    } ]
+  }, {
+    "tStartMs": 3290,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 3300,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Orange"
+    }, {
+      "utf8": " Justice,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " both",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " bounce",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 1939
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 5390,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 5400,
+    "dDurationMs": 5600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "swing"
+    }, {
+      "utf8": " their",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " arms.",
+      "tOffsetMs": 500
+    } ]
+  }, {
+    "tStartMs": 8090,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 8100,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Gangnam"
+    }, {
+      "utf8": " Style,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Kimoto",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " crosses",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " its",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " wrists",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 10990,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 11000,
+    "dDurationMs": 5500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "like"
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 135
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " real",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " dance.",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Roblox",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 12890,
+    "dDurationMs": 3610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 12900,
+    "dDurationMs": 6700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "doesn't."
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Floss,",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " neither",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 2500
+    }, {
+      "utf8": " has",
+      "tOffsetMs": 3000
+    }, {
+      "utf8": " ever",
+      "tOffsetMs": 3300
+    } ]
+  }, {
+    "tStartMs": 16490,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 16500,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "been"
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " school",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " dance.",
+      "tOffsetMs": 900
+    } ]
+  }, {
+    "tStartMs": 19590,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 19600,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " Fortnite",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " default",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " dance,",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " Kimoto",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 22290,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 22300,
+    "dDurationMs": 6700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "really"
+    }, {
+      "utf8": " dances.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Roblox",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 24890,
+    "dDurationMs": 4110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 24900,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "mostly"
+    }, {
+      "utf8": " just",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " moves",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " its",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " wrists.",
+      "tOffsetMs": 1500
+    } ]
+  } ]
+}

@@ -1,0 +1,309 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 26500,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 200,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Nvidia's"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Roblox's",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " new",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " animation",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 2590,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2600,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "models"
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 674
+    }, {
+      "utf8": " made",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " these",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " backflips.",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 5190,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 5200,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Both"
+    }, {
+      "utf8": " nailed",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " it.",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Kimoto",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " 11",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " seconds,",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 7890,
+    "dDurationMs": 3310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 7900,
+    "dDurationMs": 6300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Roblox"
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " 15.",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Side",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " flip.",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " Kimoto",
+      "tOffsetMs": 2500
+    }, {
+      "utf8": " flips",
+      "tOffsetMs": 2800
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 3100
+    } ]
+  }, {
+    "tStartMs": 11190,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 11200,
+    "dDurationMs": 6500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " air.",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " Roblox",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " does",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " cartwheel.",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " Kip",
+      "tOffsetMs": 2700
+    } ]
+  }, {
+    "tStartMs": 14190,
+    "dDurationMs": 3510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 14200,
+    "dDurationMs": 6100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "up."
+    }, {
+      "utf8": " Both",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " get",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " off",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " their",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " back",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " move.",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 17690,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 17700,
+    "dDurationMs": 5900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Tiger"
+    }, {
+      "utf8": " jump.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " A",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " dive",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " into",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " roll.",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Kimoto",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 20290,
+    "dDurationMs": 3310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 20300,
+    "dDurationMs": 6200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "dives"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " rolls.",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Roblox.",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Okay,",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " Roblox,",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 23590,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 23600,
+    "dDurationMs": 2900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "what"
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " that,",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " bro?",
+      "tOffsetMs": 600
+    } ]
+  } ]
+}

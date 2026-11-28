@@ -1,0 +1,615 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 41141,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 100,
+    "dDurationMs": 4280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "This "
+    }, {
+      "utf8": "is ",
+      "tOffsetMs": 279
+    }, {
+      "utf8": "how ",
+      "tOffsetMs": 558
+    }, {
+      "utf8": "my ",
+      "tOffsetMs": 837
+    }, {
+      "utf8": "AI ",
+      "tOffsetMs": 1116
+    }, {
+      "utf8": "creates ",
+      "tOffsetMs": 1395
+    }, {
+      "utf8": "visual ",
+      "tOffsetMs": 1674
+    }, {
+      "utf8": "effects",
+      "tOffsetMs": 1953
+    } ]
+  }, {
+    "tStartMs": 2482,
+    "dDurationMs": 1898,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2492,
+    "dDurationMs": 4372,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "for "
+    }, {
+      "utf8": "my ",
+      "tOffsetMs": 330
+    }, {
+      "utf8": "Roblox ",
+      "tOffsetMs": 660
+    }, {
+      "utf8": "game ",
+      "tOffsetMs": 990
+    }, {
+      "utf8": "on ",
+      "tOffsetMs": 1320
+    }, {
+      "utf8": "Unreal",
+      "tOffsetMs": 1650
+    } ]
+  }, {
+    "tStartMs": 4370,
+    "dDurationMs": 2494,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 4380,
+    "dDurationMs": 4825,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Engine.  "
+    }, {
+      "utf8": "So ",
+      "tOffsetMs": 286
+    }, {
+      "utf8": "I ",
+      "tOffsetMs": 572
+    }, {
+      "utf8": "asked ",
+      "tOffsetMs": 858
+    }, {
+      "utf8": "my ",
+      "tOffsetMs": 1144
+    }, {
+      "utf8": "AI: ",
+      "tOffsetMs": 1430
+    }, {
+      "utf8": "what ",
+      "tOffsetMs": 1716
+    }, {
+      "utf8": "if ",
+      "tOffsetMs": 2002
+    }, {
+      "utf8": "we",
+      "tOffsetMs": 2288
+    } ]
+  }, {
+    "tStartMs": 6854,
+    "dDurationMs": 2351,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 6864,
+    "dDurationMs": 5218,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "make "
+    }, {
+      "utf8": "them ",
+      "tOffsetMs": 211
+    }, {
+      "utf8": "in ",
+      "tOffsetMs": 422
+    }, {
+      "utf8": "Niagara ",
+      "tOffsetMs": 633
+    }, {
+      "utf8": "in ",
+      "tOffsetMs": 844
+    }, {
+      "utf8": "Unreal ",
+      "tOffsetMs": 1055
+    }, {
+      "utf8": "and ",
+      "tOffsetMs": 1266
+    }, {
+      "utf8": "bake ",
+      "tOffsetMs": 1477
+    }, {
+      "utf8": "them",
+      "tOffsetMs": 1688
+    } ]
+  }, {
+    "tStartMs": 9195,
+    "dDurationMs": 2887,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 9205,
+    "dDurationMs": 4985,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "for "
+    }, {
+      "utf8": "Roblox?  ",
+      "tOffsetMs": 393
+    }, {
+      "utf8": "Niagara ",
+      "tOffsetMs": 786
+    }, {
+      "utf8": "is ",
+      "tOffsetMs": 1179
+    }, {
+      "utf8": "an ",
+      "tOffsetMs": 1572
+    }, {
+      "utf8": "effects ",
+      "tOffsetMs": 1965
+    }, {
+      "utf8": "system ",
+      "tOffsetMs": 2358
+    }, {
+      "utf8": "in",
+      "tOffsetMs": 2751
+    } ]
+  }, {
+    "tStartMs": 12072,
+    "dDurationMs": 2118,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 12082,
+    "dDurationMs": 3772,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Unreal.  "
+    }, {
+      "utf8": "It ",
+      "tOffsetMs": 427
+    }, {
+      "utf8": "is ",
+      "tOffsetMs": 854
+    }, {
+      "utf8": "what ",
+      "tOffsetMs": 1281
+    }, {
+      "utf8": "many",
+      "tOffsetMs": 1708
+    } ]
+  }, {
+    "tStartMs": 14180,
+    "dDurationMs": 1674,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 14190,
+    "dDurationMs": 3606,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "big "
+    }, {
+      "utf8": "games ",
+      "tOffsetMs": 376
+    }, {
+      "utf8": "use.  ",
+      "tOffsetMs": 752
+    }, {
+      "utf8": "Roblox ",
+      "tOffsetMs": 1128
+    }, {
+      "utf8": "can't",
+      "tOffsetMs": 1504
+    } ]
+  }, {
+    "tStartMs": 15844,
+    "dDurationMs": 1952,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 15854,
+    "dDurationMs": 4456,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "run "
+    }, {
+      "utf8": "it, ",
+      "tOffsetMs": 229
+    }, {
+      "utf8": "but ",
+      "tOffsetMs": 458
+    }, {
+      "utf8": "it ",
+      "tOffsetMs": 687
+    }, {
+      "utf8": "can ",
+      "tOffsetMs": 916
+    }, {
+      "utf8": "play",
+      "tOffsetMs": 1145
+    } ]
+  }, {
+    "tStartMs": 17786,
+    "dDurationMs": 2524,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 17796,
+    "dDurationMs": 4931,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the "
+    }, {
+      "utf8": "image.  ",
+      "tOffsetMs": 261
+    }, {
+      "utf8": "Here's ",
+      "tOffsetMs": 522
+    }, {
+      "utf8": "what ",
+      "tOffsetMs": 783
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 1044
+    }, {
+      "utf8": "whole ",
+      "tOffsetMs": 1305
+    }, {
+      "utf8": "process ",
+      "tOffsetMs": 1566
+    }, {
+      "utf8": "looks ",
+      "tOffsetMs": 1827
+    }, {
+      "utf8": "like",
+      "tOffsetMs": 2088
+    } ]
+  }, {
+    "tStartMs": 20300,
+    "dDurationMs": 2427,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 20310,
+    "dDurationMs": 4885,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": ".  "
+    }, {
+      "utf8": "Real ",
+      "tOffsetMs": 319
+    }, {
+      "utf8": "video ",
+      "tOffsetMs": 638
+    }, {
+      "utf8": "as ",
+      "tOffsetMs": 957
+    }, {
+      "utf8": "a ",
+      "tOffsetMs": 1276
+    }, {
+      "utf8": "reference.  ",
+      "tOffsetMs": 1595
+    }, {
+      "utf8": "My ",
+      "tOffsetMs": 1914
+    }, {
+      "utf8": "AI",
+      "tOffsetMs": 2233
+    } ]
+  }, {
+    "tStartMs": 22717,
+    "dDurationMs": 2478,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 22727,
+    "dDurationMs": 3915,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "looks "
+    }, {
+      "utf8": "at ",
+      "tOffsetMs": 291
+    }, {
+      "utf8": "it ",
+      "tOffsetMs": 582
+    }, {
+      "utf8": "and ",
+      "tOffsetMs": 873
+    }, {
+      "utf8": "builds ",
+      "tOffsetMs": 1164
+    }, {
+      "utf8": "the ",
+      "tOffsetMs": 1455
+    }, {
+      "utf8": "effect ",
+      "tOffsetMs": 1746
+    }, {
+      "utf8": "in ",
+      "tOffsetMs": 2037
+    }, {
+      "utf8": "Unreal.",
+      "tOffsetMs": 2328
+    } ]
+  }, {
+    "tStartMs": 25185,
+    "dDurationMs": 1457,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 25195,
+    "dDurationMs": 3782,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "I "
+    }, {
+      "utf8": "fix ",
+      "tOffsetMs": 327
+    }, {
+      "utf8": "it ",
+      "tOffsetMs": 654
+    }, {
+      "utf8": "until ",
+      "tOffsetMs": 981
+    }, {
+      "utf8": "it",
+      "tOffsetMs": 1308
+    } ]
+  }, {
+    "tStartMs": 26632,
+    "dDurationMs": 2345,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 26642,
+    "dDurationMs": 4865,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "looks "
+    }, {
+      "utf8": "right.  ",
+      "tOffsetMs": 469
+    }, {
+      "utf8": "Then ",
+      "tOffsetMs": 938
+    }, {
+      "utf8": "he ",
+      "tOffsetMs": 1407
+    }, {
+      "utf8": "shoots",
+      "tOffsetMs": 1876
+    } ]
+  }, {
+    "tStartMs": 28967,
+    "dDurationMs": 2540,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 28977,
+    "dDurationMs": 4387,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "each "
+    }, {
+      "utf8": "frame, ",
+      "tOffsetMs": 346
+    }, {
+      "utf8": "packages ",
+      "tOffsetMs": 692
+    }, {
+      "utf8": "them ",
+      "tOffsetMs": 1038
+    }, {
+      "utf8": "into ",
+      "tOffsetMs": 1384
+    }, {
+      "utf8": "flipbook ",
+      "tOffsetMs": 1730
+    }, {
+      "utf8": "sheets, ",
+      "tOffsetMs": 2076
+    }, {
+      "utf8": "and",
+      "tOffsetMs": 2422
+    } ]
+  }, {
+    "tStartMs": 31497,
+    "dDurationMs": 1867,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 31507,
+    "dDurationMs": 4182,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Roblox "
+    }, {
+      "utf8": "Studio ",
+      "tOffsetMs": 280
+    }, {
+      "utf8": "plays ",
+      "tOffsetMs": 560
+    }, {
+      "utf8": "them ",
+      "tOffsetMs": 840
+    }, {
+      "utf8": "back.  ",
+      "tOffsetMs": 1120
+    }, {
+      "utf8": "So ",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": "you",
+      "tOffsetMs": 1680
+    } ]
+  }, {
+    "tStartMs": 33354,
+    "dDurationMs": 2335,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 33364,
+    "dDurationMs": 4368,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "tell "
+    }, {
+      "utf8": "your ",
+      "tOffsetMs": 369
+    }, {
+      "utf8": "AI: ",
+      "tOffsetMs": 738
+    }, {
+      "utf8": "create ",
+      "tOffsetMs": 1107
+    }, {
+      "utf8": "this ",
+      "tOffsetMs": 1476
+    }, {
+      "utf8": "effect ",
+      "tOffsetMs": 1845
+    }, {
+      "utf8": "in",
+      "tOffsetMs": 2214
+    } ]
+  }, {
+    "tStartMs": 35679,
+    "dDurationMs": 2053,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 35689,
+    "dDurationMs": 5452,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Niagara "
+    }, {
+      "utf8": "in ",
+      "tOffsetMs": 276
+    }, {
+      "utf8": "Unreal, ",
+      "tOffsetMs": 552
+    }, {
+      "utf8": "and ",
+      "tOffsetMs": 828
+    }, {
+      "utf8": "then ",
+      "tOffsetMs": 1104
+    }, {
+      "utf8": "bake ",
+      "tOffsetMs": 1380
+    }, {
+      "utf8": "it ",
+      "tOffsetMs": 1656
+    }, {
+      "utf8": "into",
+      "tOffsetMs": 1932
+    } ]
+  }, {
+    "tStartMs": 37722,
+    "dDurationMs": 3419,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 37732,
+    "dDurationMs": 3409,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "flipbook "
+    }, {
+      "utf8": "frames ",
+      "tOffsetMs": 457
+    }, {
+      "utf8": "for ",
+      "tOffsetMs": 914
+    }, {
+      "utf8": "Roblox.",
+      "tOffsetMs": 1371
+    } ]
+  } ]
+}
