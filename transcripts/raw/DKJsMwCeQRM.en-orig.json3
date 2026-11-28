@@ -1,0 +1,7059 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 542401,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 400,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Okay,"
+    }, {
+      "utf8": " today",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " I'm",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " going",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " show",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " how",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 1990,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2000,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "I'm"
+    }, {
+      "utf8": " making",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " VFX",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " upcoming",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " FPS",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 4590,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 4600,
+    "dDurationMs": 2200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "game."
+    } ]
+  }, {
+    "tStartMs": 6990,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 7000,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Still"
+    }, {
+      "utf8": " Roblox,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " but",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " these",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " was",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 9490,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 9500,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "made"
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Unreal",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Engine.",
+      "tOffsetMs": 900
+    } ]
+  }, {
+    "tStartMs": 11690,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 11700,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Step"
+    }, {
+      "utf8": " by",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " step",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " exactly",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " what",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " tell",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 13890,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 13900,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "your"
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " get",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " same",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " results.",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 16690,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 16700,
+    "dDurationMs": 5500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "So"
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " untitled",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " FPS",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " needs",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " ton",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 18690,
+    "dDurationMs": 3510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 18700,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "effects,"
+    }, {
+      "utf8": " explosions,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " auras,",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " fire,",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " ice,",
+      "tOffsetMs": 2900
+    } ]
+  }, {
+    "tStartMs": 22190,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 22200,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "gunshots."
+    } ]
+  }, {
+    "tStartMs": 23890,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 23900,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " real",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " quick,",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " here's",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " a little",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " sneak",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 25590,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 25600,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "peek"
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " map",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " we",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " have",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " so",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " far.",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 28690,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 28700,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "In the"
+    }, {
+      "utf8": " next",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " video,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " I'll",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " show",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 30290,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 30300,
+    "dDurationMs": 5900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "entire"
+    }, {
+      "utf8": " map",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " how",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " it was",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " made",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " piece",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " by",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 32690,
+    "dDurationMs": 3510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 32700,
+    "dDurationMs": 3500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "piece"
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " full",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 720
+    }, {
+      "utf8": " detail.",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 36890,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 36900,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Okay,"
+    }, {
+      "utf8": " back",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 1090
+    }, {
+      "utf8": " effects.",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 39290,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 39300,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "So"
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " asked",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " AI,",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " what",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " if",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " we",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " made",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " them",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 41390,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 41400,
+    "dDurationMs": 3800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "in"
+    }, {
+      "utf8": " Unreal's",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " Niagara",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " bake",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " them",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 43390,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 43400,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Roblox?"
+    } ]
+  }, {
+    "tStartMs": 45190,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 45200,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Niagara"
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Unreal's",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " effects",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " system.",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " It's",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 47490,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 47500,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "what"
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " lot",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " big",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " games",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " use.",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Roblox",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 49890,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 49900,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "can't"
+    }, {
+      "utf8": " run",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " it,",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " but",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Roblox",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " can",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " play",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 51890,
+    "dDurationMs": 1310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 51900,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "pictures."
+    } ]
+  }, {
+    "tStartMs": 53190,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 53200,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "So"
+    }, {
+      "utf8": " here's",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " whole",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " pipeline.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " A real",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 55290,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 55300,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "video"
+    }, {
+      "utf8": " as",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " reference.",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " My",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " watches",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 2600
+    } ]
+  }, {
+    "tStartMs": 58190,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 58200,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and"
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 95
+    }, {
+      "utf8": " builds",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " effect",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Unreal.",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 60090,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 60100,
+    "dDurationMs": 4099,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "I"
+    }, {
+      "utf8": " correct",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " until",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " looks",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " right.",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " Then",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 62390,
+    "dDurationMs": 1809,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 62400,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "it"
+    }, {
+      "utf8": " films",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 480
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " frame,",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " packs",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " them",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 64189,
+    "dDurationMs": 2311,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 64199,
+    "dDurationMs": 4701,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "into"
+    }, {
+      "utf8": " flipbook",
+      "tOffsetMs": 201
+    }, {
+      "utf8": " sheets,",
+      "tOffsetMs": 601
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1201
+    }, {
+      "utf8": " Roblox",
+      "tOffsetMs": 1401
+    }, {
+      "utf8": " Studio",
+      "tOffsetMs": 1801
+    } ]
+  }, {
+    "tStartMs": 66490,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 66500,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "plays"
+    }, {
+      "utf8": " them.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " tell",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " your",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " AI,",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " make",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 68890,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 68900,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "this"
+    }, {
+      "utf8": " effect",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Unreal's",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 1185
+    }, {
+      "utf8": " Niagara,",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 70890,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 70900,
+    "dDurationMs": 3770,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "then"
+    }, {
+      "utf8": " bake",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " into",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " flipbook",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " frames",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 72790,
+    "dDurationMs": 1880,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 72800,
+    "dDurationMs": 3890,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Roblox."
+    } ]
+  }, {
+    "tStartMs": 74660,
+    "dDurationMs": 2030,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 74670,
+    "dDurationMs": 2020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    } ]
+  }, {
+    "tStartMs": 78090,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 78100,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "First,"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " setup.",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " My",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " made",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " a whole",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 80390,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 80400,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Unreal"
+    }, {
+      "utf8": " project",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " just",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " this.",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 82790,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 82800,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "With"
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tool",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " its",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " own.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " It",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " plays",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 84590,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 84600,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "effect,"
+    }, {
+      "utf8": " stops",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " time,",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " takes",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " picture",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 86790,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 86800,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "of"
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " single",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " frame.",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " tell",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " your",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 88790,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 88800,
+    "dDurationMs": 4220,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "AI,"
+    }, {
+      "utf8": " set",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " up",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " an",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Unreal",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " project",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " a tool",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 91490,
+    "dDurationMs": 1530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 91500,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "that"
+    }, {
+      "utf8": " films",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Niagara",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " effect",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " frame",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 93010,
+    "dDurationMs": 2790,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 93020,
+    "dDurationMs": 4780,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    }, {
+      "utf8": " by",
+      "tOffsetMs": 280
+    }, {
+      "utf8": " frame.",
+      "tOffsetMs": 380
+    } ]
+  }, {
+    "tStartMs": 95790,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 95800,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Here's"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " funny",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " part.",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " Unreal's",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Python",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 97790,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 97800,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "can't"
+    }, {
+      "utf8": " build",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Niagara",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " effects",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " its",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " own.",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 100090,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 100100,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "So"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " found",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " Unreal's",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " converter",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 101890,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 101900,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "old"
+    }, {
+      "utf8": " effect",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " system",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " builds",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 103690,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 103700,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "effect"
+    }, {
+      "utf8": " through",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 500
+    } ]
+  }, {
+    "tStartMs": 105190,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 105200,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "big"
+    }, {
+      "utf8": " brain.",
+      "tOffsetMs": 200
+    } ]
+  }, {
+    "tStartMs": 106690,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 106700,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " runs",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " by",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " itself.",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Unreal",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " opens,",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 109090,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 109100,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "builds"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " effect,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " films",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " it,",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " closes",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 111690,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 111700,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "about"
+    }, {
+      "utf8": " 30",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " seconds.",
+      "tOffsetMs": 600
+    } ]
+  }, {
+    "tStartMs": 115790,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 115800,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And it"
+    }, {
+      "utf8": " keeps",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " take,",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " so",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " I can",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " always",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 117690,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 117700,
+    "dDurationMs": 4892,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "go"
+    }, {
+      "utf8": " back",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " one.",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 856
+    } ]
+  }, {
+    "tStartMs": 120190,
+    "dDurationMs": 2402,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 120200,
+    "dDurationMs": 5292,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Every"
+    }, {
+      "utf8": " starts",
+      "tOffsetMs": 692
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 992
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1092
+    }, {
+      "utf8": " real",
+      "tOffsetMs": 1192
+    }, {
+      "utf8": " video.",
+      "tOffsetMs": 1392
+    }, {
+      "utf8": " These",
+      "tOffsetMs": 2192
+    } ]
+  }, {
+    "tStartMs": 122582,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 122592,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "are the"
+    }, {
+      "utf8": " videos",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " used",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " as",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " reference.",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 125482,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 125492,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Soft"
+    }, {
+      "utf8": " Tofu",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " VFX",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 1579
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " CG",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " How",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 2600
+    } ]
+  }, {
+    "tStartMs": 128282,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 128292,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Unreal"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " Sander",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " 22",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " Roblox",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " Studio.",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 131482,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 131492,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "They're"
+    }, {
+      "utf8": " only",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " guide",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " show",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " how",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 133182,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 133192,
+    "dDurationMs": 4359,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "reach"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " result.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " YouTube",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " full",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 135382,
+    "dDurationMs": 2169,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 135392,
+    "dDurationMs": 5600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "free"
+    }, {
+      "utf8": " tutorials",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " your",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " can",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " learn",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 137541,
+    "dDurationMs": 3451,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 137551,
+    "dDurationMs": 3441,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 41
+    }, {
+      "utf8": " them",
+      "tOffsetMs": 141
+    }, {
+      "utf8": " just",
+      "tOffsetMs": 641
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 841
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1041
+    }, {
+      "utf8": " do.",
+      "tOffsetMs": 1241
+    } ]
+  }, {
+    "tStartMs": 141182,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 141192,
+    "dDurationMs": 2800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "My"
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " watches",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " each",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " frame",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " by",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " frame",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 143436,
+    "dDurationMs": 556,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 143446,
+    "dDurationMs": 2746,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    } ]
+  }, {
+    "tStartMs": 143982,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 143992,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "every"
+    }, {
+      "utf8": " 10th",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " a second",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " writes",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " down",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 146182,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 146192,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "everything"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " sees.",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " tell",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 1839
+    } ]
+  }, {
+    "tStartMs": 148082,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 148092,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "your"
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " watch",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " this",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " video",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " frame",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " by",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " frame",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 150882,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 150892,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and"
+    }, {
+      "utf8": " write",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " down",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " everything",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " see.",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 154082,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 154092,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " told",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " this",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " chance",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " reach",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 156082,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 156092,
+    "dDurationMs": 3729,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " quality",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " videos,",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " not",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " copy",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " what",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 158382,
+    "dDurationMs": 1439,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 158392,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "we"
+    }, {
+      "utf8": " had.",
+      "tOffsetMs": 100
+    } ]
+  }, {
+    "tStartMs": 159811,
+    "dDurationMs": 1681,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 159821,
+    "dDurationMs": 3471,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    }, {
+      "utf8": " Now",
+      "tOffsetMs": 471
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 571
+    }, {
+      "utf8": " cool",
+      "tOffsetMs": 671
+    }, {
+      "utf8": " part.",
+      "tOffsetMs": 871
+    }, {
+      "utf8": " How",
+      "tOffsetMs": 1371
+    }, {
+      "utf8": " do",
+      "tOffsetMs": 1471
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1571
+    } ]
+  }, {
+    "tStartMs": 161482,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 161492,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "make"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " look",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " anime?",
+      "tOffsetMs": 600
+    } ]
+  }, {
+    "tStartMs": 163282,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 163292,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Every"
+    }, {
+      "utf8": " particle",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " gets",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " same",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " material",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 165082,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 165092,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " draws",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " flat",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " colors.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 1279
+    }, {
+      "utf8": " Three",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 166882,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 166892,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "tones"
+    }, {
+      "utf8": " lit",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " side",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " a cartoon.",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 169882,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 169892,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "White"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " yellow",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " middle,",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " red",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 171582,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 171592,
+    "dDurationMs": 3800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "orange"
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 20
+    }, {
+      "utf8": " outside,",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " cools",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 172982,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 172992,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "down"
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " almost",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " black.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Then",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " outline",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 175382,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 175392,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "gets"
+    }, {
+      "utf8": " lumpy",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 804
+    }, {
+      "utf8": " holes",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " eat",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " into",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 177382,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 177392,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "so"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " breaks",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " apart",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " clouds.",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 179582,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 179592,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " light",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " it's",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " full",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " very",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 181682,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 181692,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "first"
+    }, {
+      "utf8": " frame.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Then",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " just",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " cuts.",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " It",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " never",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 184082,
+    "dDurationMs": 3410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 184092,
+    "dDurationMs": 6300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "fades."
+    }, {
+      "utf8": " That's",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " what",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " makes",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " hit",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " hard.",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 187482,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 187492,
+    "dDurationMs": 4700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " it's",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " real",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " 3D.",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Lobes,",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " domes,",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " petals",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 190382,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 190392,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "flying"
+    }, {
+      "utf8": " everywhere.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " camera",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " just",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 192182,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 192192,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "flattens"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " into",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " pictures.",
+      "tOffsetMs": 800
+    } ]
+  }, {
+    "tStartMs": 194682,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 194692,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "The"
+    }, {
+      "utf8": " ice",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " dome",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " isn't",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " even",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " ball.",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " It's",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 196682,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 196692,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "flat"
+    }, {
+      "utf8": " picture",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " draws",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " a ball",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 198582,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 198592,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "itself."
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " tell",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " your",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " use",
+      "tOffsetMs": 2300
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 2495
+    } ]
+  }, {
+    "tStartMs": 201282,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 201292,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "flat"
+    }, {
+      "utf8": " anime",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " colors,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " light",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " cuts",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " off",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 203582,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 203592,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "instead"
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " fading,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " keep",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " everything",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 205482,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 205492,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "moving."
+    } ]
+  }, {
+    "tStartMs": 207882,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 207892,
+    "dDurationMs": 3300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "But"
+    }, {
+      "utf8": " here's",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " problem.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Effects",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " are",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 209382,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 209392,
+    "dDurationMs": 2900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "see-through"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " a camera",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " can't",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " film",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 211182,
+    "dDurationMs": 1110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 211192,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "see-through."
+    } ]
+  }, {
+    "tStartMs": 212282,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 212292,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "So it"
+    }, {
+      "utf8": " films",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " frame",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " twice.",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " Once",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 214282,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 214292,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "black,"
+    }, {
+      "utf8": " once",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " white.",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " On",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " black,",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " dark",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 217082,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 217092,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "streaks"
+    }, {
+      "utf8": " disappear.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " On",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " white,",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " soft",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 219282,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 219292,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "glow"
+    }, {
+      "utf8": " disappears.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " But",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " where",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 221382,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 221392,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "pictures"
+    }, {
+      "utf8": " are",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " different,",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " that's",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " exactly",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 223382,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 223392,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "how"
+    }, {
+      "utf8": " see-through",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " pixel",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " is.",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 225482,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 225492,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "get"
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " perfect",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " clean",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " cutout",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 1795
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 227682,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 227692,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "any"
+    }, {
+      "utf8": " background.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " tell",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " your",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " film",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 230482,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 230492,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "every"
+    }, {
+      "utf8": " frame",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " black",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 1380
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 231982,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 231992,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "white"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " cut",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " out",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " where",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " they",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 233882,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 233892,
+    "dDurationMs": 2400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "differ."
+    } ]
+  }, {
+    "tStartMs": 236447,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 236457,
+    "dDurationMs": 2020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    } ]
+  }, {
+    "tStartMs": 238582,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 238592,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Then"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " frames",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " go",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " into",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " sheets.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " 16",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 240482,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 240492,
+    "dDurationMs": 3802,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "frames"
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " picture,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " 4x4.",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 242782,
+    "dDurationMs": 1512,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 242792,
+    "dDurationMs": 3602,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " Roblox",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " flips",
+      "tOffsetMs": 602
+    }, {
+      "utf8": " through",
+      "tOffsetMs": 802
+    }, {
+      "utf8": " them",
+      "tOffsetMs": 1002
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1302
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1402
+    } ]
+  }, {
+    "tStartMs": 244284,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 244294,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "particle"
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " flipbook.",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " tell",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 246384,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 246394,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "your"
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " pack",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " frames",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " into",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " flipbook",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 248484,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 248494,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sheets"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " play",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " them",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " particle",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 250384,
+    "dDurationMs": 1210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 250394,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Roblox."
+    } ]
+  }, {
+    "tStartMs": 251584,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 251594,
+    "dDurationMs": 5200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "The"
+    }, {
+      "utf8": " explosion",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " 48",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " frames.",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " three",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 254284,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 254294,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sheets"
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " after",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " other.",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 1813
+    } ]
+  }, {
+    "tStartMs": 256784,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 256794,
+    "dDurationMs": 2900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Looks"
+    }, {
+      "utf8": " sick.",
+      "tOffsetMs": 400
+    } ]
+  }, {
+    "tStartMs": 260484,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 260494,
+    "dDurationMs": 5600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " the biggest",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " powers,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " waves,",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " these",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 262784,
+    "dDurationMs": 3310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 262794,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "aren't"
+    }, {
+      "utf8": " Niagara,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " they're",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " 3D.",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 266084,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 266094,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "At"
+    }, {
+      "utf8": " first",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " wave",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " was",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " flat",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " picture",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 268484,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 268494,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "from"
+    }, {
+      "utf8": " behind",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " was",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " just",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " thin",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " line.",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 270884,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 270894,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "I'm"
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " needs",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " to flash",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " change",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " so",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 273084,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 273094,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "it"
+    }, {
+      "utf8": " looks",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " alive.",
+      "tOffsetMs": 400
+    } ]
+  }, {
+    "tStartMs": 275884,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 275894,
+    "dDurationMs": 3794,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "So"
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " piece",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " of",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " switches",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " a new",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 277684,
+    "dDurationMs": 2004,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 277694,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "shape"
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " few",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " frames.",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " It",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " doesn't",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 279678,
+    "dDurationMs": 2016,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 279688,
+    "dDurationMs": 4585,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    }, {
+      "utf8": " bounce,",
+      "tOffsetMs": 206
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 606
+    }, {
+      "utf8": " flashes.",
+      "tOffsetMs": 806
+    }, {
+      "utf8": " And",
+      "tOffsetMs": 1506
+    }, {
+      "utf8": " around",
+      "tOffsetMs": 1606
+    } ]
+  }, {
+    "tStartMs": 281684,
+    "dDurationMs": 2589,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 281694,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "it"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " sub",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " effects,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " shock",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " rings,",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " dust,",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 284263,
+    "dDurationMs": 2731,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 284273,
+    "dDurationMs": 5895,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    }, {
+      "utf8": " wind",
+      "tOffsetMs": 221
+    }, {
+      "utf8": " lines",
+      "tOffsetMs": 521
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 821
+    }, {
+      "utf8": " sparks.",
+      "tOffsetMs": 921
+    } ]
+  }, {
+    "tStartMs": 286984,
+    "dDurationMs": 3184,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 286994,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "That's"
+    }, {
+      "utf8": " what",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " makes",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " feel",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " 3D.",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 290158,
+    "dDurationMs": 1936,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 290168,
+    "dDurationMs": 4026,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    }, {
+      "utf8": " Then",
+      "tOffsetMs": 226
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 426
+    }, {
+      "utf8": " head.",
+      "tOffsetMs": 526
+    }, {
+      "utf8": " I'm",
+      "tOffsetMs": 1026
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 1126
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1626
+    }, {
+      "utf8": " needs",
+      "tOffsetMs": 1726
+    } ]
+  }, {
+    "tStartMs": 292084,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 292094,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "a shield"
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " front",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " an",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " arrowhead.",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 294184,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 294194,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "my"
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " built",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " six",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " glass",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " shields",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " 3D",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 2700
+    } ]
+  }, {
+    "tStartMs": 296984,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 296994,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "a script"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " blender.",
+      "tOffsetMs": 600
+    } ]
+  }, {
+    "tStartMs": 299284,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 299294,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Then"
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " white",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " hot",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " ball",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " behind",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " shield",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 301484,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 301494,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and"
+    }, {
+      "utf8": " a glowing",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " source",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " at",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " hands",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " so",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 303484,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 303494,
+    "dDurationMs": 5000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "never"
+    }, {
+      "utf8": " starts",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " flat",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " end.",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 305584,
+    "dDurationMs": 2910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 305594,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "tell"
+    }, {
+      "utf8": " your",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " make",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " piece",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " flash,",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " add",
+      "tOffsetMs": 2700
+    } ]
+  }, {
+    "tStartMs": 308484,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 308494,
+    "dDurationMs": 4599,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "sub"
+    }, {
+      "utf8": " effects",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " around",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " build",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " 3D",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 310684,
+    "dDurationMs": 2409,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 310694,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "shield"
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " its",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " head.",
+      "tOffsetMs": 700
+    } ]
+  }, {
+    "tStartMs": 313083,
+    "dDurationMs": 711,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 313093,
+    "dDurationMs": 2601,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    } ]
+  }, {
+    "tStartMs": 313784,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 313794,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Its"
+    }, {
+      "utf8": " textures",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " are",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " painted",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " real",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " brush",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 315684,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 315694,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "strokes"
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " Yora's",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " photo.",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " made",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " whole",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 318284,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 318294,
+    "dDurationMs": 5934,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "video"
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " editor.",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " It's",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " free,",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " links",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 320584,
+    "dDurationMs": 3644,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 320594,
+    "dDurationMs": 5400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "in"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " description.",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " energy",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " wave",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 324218,
+    "dDurationMs": 1776,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 324228,
+    "dDurationMs": 3866,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 166
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 266
+    }, {
+      "utf8": " ice",
+      "tOffsetMs": 466
+    }, {
+      "utf8": " wave",
+      "tOffsetMs": 666
+    }, {
+      "utf8": " with",
+      "tOffsetMs": 1166
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1266
+    }, {
+      "utf8": " crystal",
+      "tOffsetMs": 1366
+    } ]
+  }, {
+    "tStartMs": 325984,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 325994,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "in"
+    }, {
+      "utf8": " its",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " head",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " freezes",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " floor",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 328084,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 328094,
+    "dDurationMs": 2700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "leaves"
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " mist.",
+      "tOffsetMs": 300
+    } ]
+  }, {
+    "tStartMs": 331884,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 331894,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " sword",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " swing.",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " tip",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 333984,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 333994,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "guard"
+    }, {
+      "utf8": " are",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " traced",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " through",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " swing",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 335884,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 335894,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " slash",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " laid",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " between",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " them",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " so",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 338084,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 338094,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "always"
+    }, {
+      "utf8": " rides",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " blade.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " tell",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " your",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 340484,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 340494,
+    "dDurationMs": 6300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "AI"
+    }, {
+      "utf8": " trace",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " blade's",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " tip",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 2074
+    } ]
+  }, {
+    "tStartMs": 342584,
+    "dDurationMs": 4210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 342594,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "guard"
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " lay",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " slash",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " between",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " them.",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 348784,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 348794,
+    "dDurationMs": 3700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Real"
+    }, {
+      "utf8": " quick,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " if",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " this",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " helping",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " you,",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 350684,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 350694,
+    "dDurationMs": 2900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "would"
+    }, {
+      "utf8": " really",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " help",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " channel",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " me",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " if",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 352484,
+    "dDurationMs": 1110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 352494,
+    "dDurationMs": 2400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "you hit"
+    }, {
+      "utf8": " subscribe",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " turn",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 353584,
+    "dDurationMs": 1310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 353594,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "notifications."
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 765
+    } ]
+  }, {
+    "tStartMs": 354884,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 354894,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "I'm"
+    }, {
+      "utf8": " dropping",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " lot",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " more",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " AI",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " workflows.",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 358084,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 358094,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Timing"
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " big",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " deal.",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " 16",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " frames,",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " 20",
+      "tOffsetMs": 2400
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 2700
+    } ]
+  }, {
+    "tStartMs": 360884,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 360894,
+    "dDurationMs": 4201,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "30"
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 20
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " second.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " A",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " loop",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " has",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " loop",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 363184,
+    "dDurationMs": 1911,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 363194,
+    "dDurationMs": 3801,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "with"
+    }, {
+      "utf8": " no",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " jump.",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " blends",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " last",
+      "tOffsetMs": 1601
+    } ]
+  }, {
+    "tStartMs": 365085,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 365095,
+    "dDurationMs": 3500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "frames"
+    }, {
+      "utf8": " into",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " first",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " ones.",
+      "tOffsetMs": 900
+    } ]
+  }, {
+    "tStartMs": 366985,
+    "dDurationMs": 1610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 366995,
+    "dDurationMs": 3700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "A"
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " shot",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 464
+    }, {
+      "utf8": " starts",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " its",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " second",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 368585,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 368595,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "frame"
+    }, {
+      "utf8": " cuz",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " first",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " was",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " left",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " over",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 370685,
+    "dDurationMs": 1310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 370695,
+    "dDurationMs": 4624,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "from"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " warm",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " up.",
+      "tOffsetMs": 600
+    } ]
+  }, {
+    "tStartMs": 371985,
+    "dDurationMs": 3334,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 371995,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "A"
+    }, {
+      "utf8": " full",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " explosion",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " before",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " explosion.",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 375309,
+    "dDurationMs": 686,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 375319,
+    "dDurationMs": 2876,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    } ]
+  }, {
+    "tStartMs": 375985,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 375995,
+    "dDurationMs": 6300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " aura's",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " edge",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " new",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " single",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 378185,
+    "dDurationMs": 4110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 378195,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "frame."
+    }, {
+      "utf8": " That's",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " why",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " crackles",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " that.",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 382785,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 382795,
+    "dDurationMs": 2400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Okay."
+    } ]
+  }, {
+    "tStartMs": 383785,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 383795,
+    "dDurationMs": 3700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Now"
+    }, {
+      "utf8": " what",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " got",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " wrong?",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 694
+    } ]
+  }, {
+    "tStartMs": 385185,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 385195,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Cuz"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " got",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " a lot",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " wrong.",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " aura's",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " edge",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 387485,
+    "dDurationMs": 1910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 387495,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "took"
+    }, {
+      "utf8": " nine",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " tries.",
+      "tOffsetMs": 500
+    } ]
+  }, {
+    "tStartMs": 389385,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 389395,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "I"
+    }, {
+      "utf8": " told",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " are",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " doing",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " spiky.",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " It's",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 391585,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 391595,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "like"
+    }, {
+      "utf8": " noise",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " static,",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " sound",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " waves,",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 1409
+    } ]
+  }, {
+    "tStartMs": 393285,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 393295,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "not"
+    }, {
+      "utf8": " spikes.",
+      "tOffsetMs": 300
+    } ]
+  }, {
+    "tStartMs": 395585,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 395595,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Then"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " made",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " them",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " so",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " thin",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " they",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " look",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 397385,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 397395,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "lines."
+    } ]
+  }, {
+    "tStartMs": 399185,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 399195,
+    "dDurationMs": 4900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Then"
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " sent",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " a picture",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " copied",
+      "tOffsetMs": 1500
+    } ]
+  }, {
+    "tStartMs": 400985,
+    "dDurationMs": 3110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 400995,
+    "dDurationMs": 5100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " picture",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " way",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " too",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " literally.",
+      "tOffsetMs": 1100
+    } ]
+  }, {
+    "tStartMs": 404085,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 404095,
+    "dDurationMs": 3974,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Then"
+    }, {
+      "utf8": " I'm",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " like,",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " why",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " did",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " upload",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " change",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 406085,
+    "dDurationMs": 1984,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 406095,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "how"
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " aura",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " looks",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " bottom?",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " It",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 408059,
+    "dDurationMs": 1936,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 408069,
+    "dDurationMs": 4426,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    }, {
+      "utf8": " wasn't",
+      "tOffsetMs": 26
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 326
+    }, {
+      "utf8": " upload.",
+      "tOffsetMs": 426
+    }, {
+      "utf8": " In",
+      "tOffsetMs": 1126
+    }, {
+      "utf8": " Roblox",
+      "tOffsetMs": 1326
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1826
+    } ]
+  }, {
+    "tStartMs": 409985,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 409995,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "particle"
+    }, {
+      "utf8": " size",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " only",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " half",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " its",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " width.",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " So",
+      "tOffsetMs": 2300
+    } ]
+  }, {
+    "tStartMs": 412485,
+    "dDurationMs": 2310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 412495,
+    "dDurationMs": 4089,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " aura",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " was",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " twice",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " as",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " big",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " as",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " thought",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 414785,
+    "dDurationMs": 1799,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 414795,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and"
+    }, {
+      "utf8": " its",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " feet",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " were",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " under",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " floor.",
+      "tOffsetMs": 1200
+    } ]
+  }, {
+    "tStartMs": 416574,
+    "dDurationMs": 2221,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 416584,
+    "dDurationMs": 4411,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    }, {
+      "utf8": " And",
+      "tOffsetMs": 211
+    }, {
+      "utf8": " our",
+      "tOffsetMs": 511
+    }, {
+      "utf8": " fixing",
+      "tOffsetMs": 811
+    }, {
+      "utf8": " feet",
+      "tOffsetMs": 1211
+    }, {
+      "utf8": " nobody",
+      "tOffsetMs": 1611
+    }, {
+      "utf8": " could",
+      "tOffsetMs": 2011
+    } ]
+  }, {
+    "tStartMs": 418785,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 418795,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "see."
+    } ]
+  }, {
+    "tStartMs": 420985,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 420995,
+    "dDurationMs": 3600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "The"
+    }, {
+      "utf8": " sword",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " swing,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " I'm",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " make",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " sure",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 423085,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 423095,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "slash"
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " touching",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " blade",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " whole",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 424585,
+    "dDurationMs": 3810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 424595,
+    "dDurationMs": 5900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "way"
+    }, {
+      "utf8": " cuz",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " right",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " now",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " see",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " gap.",
+      "tOffsetMs": 1700
+    } ]
+  }, {
+    "tStartMs": 428385,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 428395,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Three"
+    }, {
+      "utf8": " gaps,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 634
+    }, {
+      "utf8": " three",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " fixes.",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Now",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 430485,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 430495,
+    "dDurationMs": 4429,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "whole"
+    }, {
+      "utf8": " slash",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " laid",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " again",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " frame",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 432685,
+    "dDurationMs": 2239,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 432695,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "right"
+    }, {
+      "utf8": " on the",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " blade.",
+      "tOffsetMs": 400
+    } ]
+  }, {
+    "tStartMs": 434914,
+    "dDurationMs": 2581,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 434924,
+    "dDurationMs": 4671,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 171
+    }, {
+      "utf8": " wind,",
+      "tOffsetMs": 271
+    }, {
+      "utf8": " first",
+      "tOffsetMs": 771
+    }, {
+      "utf8": " try.",
+      "tOffsetMs": 1071
+    }, {
+      "utf8": " From",
+      "tOffsetMs": 1771
+    }, {
+      "utf8": " behind",
+      "tOffsetMs": 1871
+    } ]
+  }, {
+    "tStartMs": 437485,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 437495,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "it was"
+    }, {
+      "utf8": " a gun",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " sight",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " blow",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " was",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 439585,
+    "dDurationMs": 3710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 439595,
+    "dDurationMs": 3700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "paw."
+    }, {
+      "utf8": " Third",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " try,",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " fixed.",
+      "tOffsetMs": 1300
+    } ]
+  }, {
+    "tStartMs": 443885,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 443895,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " time",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " Unreal",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " closed",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " left",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 445985,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 445995,
+    "dDurationMs": 5300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "crash"
+    }, {
+      "utf8": " window",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " screen.",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " Every",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " single",
+      "tOffsetMs": 2100
+    } ]
+  }, {
+    "tStartMs": 448685,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 448695,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "time"
+    }, {
+      "utf8": " until",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " learned",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " to",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " clean",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " up",
+      "tOffsetMs": 2000
+    }, {
+      "utf8": " after",
+      "tOffsetMs": 2200
+    } ]
+  }, {
+    "tStartMs": 451285,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 451295,
+    "dDurationMs": 4000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "itself."
+    } ]
+  }, {
+    "tStartMs": 453085,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 453095,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "So"
+    }, {
+      "utf8": " here's",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " everything",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " so",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " far",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " Unreal",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 455285,
+    "dDurationMs": 1210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 455295,
+    "dDurationMs": 3210,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and"
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " game.",
+      "tOffsetMs": 300
+    } ]
+  }, {
+    "tStartMs": 456485,
+    "dDurationMs": 2020,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 456495,
+    "dDurationMs": 2800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "The explosion,"
+    } ]
+  }, {
+    "tStartMs": 458495,
+    "dDurationMs": 800,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 458505,
+    "dDurationMs": 3390,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    } ]
+  }, {
+    "tStartMs": 459285,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 459295,
+    "dDurationMs": 2600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " aura,",
+      "tOffsetMs": 200
+    } ]
+  }, {
+    "tStartMs": 461985,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 461995,
+    "dDurationMs": 2700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " power",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " up,",
+      "tOffsetMs": 500
+    } ]
+  }, {
+    "tStartMs": 464785,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 464795,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " ice",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " vortex,",
+      "tOffsetMs": 400
+    } ]
+  }, {
+    "tStartMs": 466485,
+    "dDurationMs": 1410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 466495,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the fireball,"
+    } ]
+  }, {
+    "tStartMs": 467885,
+    "dDurationMs": 3410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 467895,
+    "dDurationMs": 3400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "the"
+    }, {
+      "utf8": " wind",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 435
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " impacts.",
+      "tOffsetMs": 800
+    } ]
+  }, {
+    "tStartMs": 471685,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 471695,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " today",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " alone",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " remade",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " old",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " ones",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 473685,
+    "dDurationMs": 3810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 473695,
+    "dDurationMs": 8300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "too."
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 530
+    }, {
+      "utf8": " Heals,",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " cloaks,",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " stuns,",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " fire,",
+      "tOffsetMs": 3000
+    } ]
+  }, {
+    "tStartMs": 477485,
+    "dDurationMs": 4510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 477495,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ice,"
+    }, {
+      "utf8": " poison,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " gunshot.",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 482075,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 482085,
+    "dDurationMs": 2020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    } ]
+  }, {
+    "tStartMs": 489385,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 489395,
+    "dDurationMs": 3602,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "209"
+    }, {
+      "utf8": " effects",
+      "tOffsetMs": 502
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 902
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 1002
+    }, {
+      "utf8": " day.",
+      "tOffsetMs": 1302
+    } ]
+  }, {
+    "tStartMs": 493787,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 493797,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "So,"
+    }, {
+      "utf8": " what",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " did",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 733
+    }, {
+      "utf8": " cost?",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " started",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 495687,
+    "dDurationMs": 2610,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 495697,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "this"
+    }, {
+      "utf8": " on",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " Opus",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " 5.5",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " cuz",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 1600
+    }, {
+      "utf8": " Fable",
+      "tOffsetMs": 1800
+    }, {
+      "utf8": " week",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " ran",
+      "tOffsetMs": 2400
+    } ]
+  }, {
+    "tStartMs": 498287,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 498297,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "out"
+    }, {
+      "utf8": " that",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " day.",
+      "tOffsetMs": 300
+    } ]
+  }, {
+    "tStartMs": 500087,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 500097,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Then"
+    }, {
+      "utf8": " Fable",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " 5.2",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 983
+    }, {
+      "utf8": " took",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " over.",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " Every",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 502187,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 502197,
+    "dDurationMs": 4100,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "bake"
+    }, {
+      "utf8": " takes",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " about",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " 30",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " seconds.",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " Most",
+      "tOffsetMs": 1800
+    } ]
+  }, {
+    "tStartMs": 504287,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 504297,
+    "dDurationMs": 4400,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "effects"
+    }, {
+      "utf8": " took",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " or",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " two",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " tries.",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " The",
+      "tOffsetMs": 1900
+    } ]
+  }, {
+    "tStartMs": 506287,
+    "dDurationMs": 2410,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 506297,
+    "dDurationMs": 4600,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "explosion"
+    }, {
+      "utf8": " took",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " eight.",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 508687,
+    "dDurationMs": 2210,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 508697,
+    "dDurationMs": 7200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "Today"
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " Fable",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " week",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 898
+    }, {
+      "utf8": " went",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " from",
+      "tOffsetMs": 1200
+    }, {
+      "utf8": " 78",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 510887,
+    "dDurationMs": 5010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 510897,
+    "dDurationMs": 6000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "to"
+    }, {
+      "utf8": " 97%",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " and",
+      "tOffsetMs": 1500
+    }, {
+      "utf8": " that's",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " not",
+      "tOffsetMs": 1900
+    }, {
+      "utf8": " only",
+      "tOffsetMs": 2200
+    }, {
+      "utf8": " effects.",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 515887,
+    "dDurationMs": 1010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 515897,
+    "dDurationMs": 4300,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " my",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " verdict,",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " [music]",
+      "tOffsetMs": 248
+    } ]
+  }, {
+    "tStartMs": 516887,
+    "dDurationMs": 3310,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 516897,
+    "dDurationMs": 5800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "this"
+    }, {
+      "utf8": " looks",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " like",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " a",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " real",
+      "tOffsetMs": 700
+    }, {
+      "utf8": " game.",
+      "tOffsetMs": 1000
+    } ]
+  }, {
+    "tStartMs": 520187,
+    "dDurationMs": 2510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 520197,
+    "dDurationMs": 5500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "It"
+    }, {
+      "utf8": " still",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " takes",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " corrections,",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " but",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " way",
+      "tOffsetMs": 1700
+    }, {
+      "utf8": " less",
+      "tOffsetMs": 2000
+    } ]
+  }, {
+    "tStartMs": 522687,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 522697,
+    "dDurationMs": 5700,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "and"
+    }, {
+      "utf8": " every",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " fix",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " is",
+      "tOffsetMs": 900
+    }, {
+      "utf8": " one",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " message.",
+      "tOffsetMs": 1400
+    } ]
+  }, {
+    "tStartMs": 525687,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 525697,
+    "dDurationMs": 4204,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "And"
+    }, {
+      "utf8": " next",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " video,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 1000
+    }, {
+      "utf8": " whole",
+      "tOffsetMs": 1100
+    }, {
+      "utf8": " map",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " piece",
+      "tOffsetMs": 2100
+    }, {
+      "utf8": " by",
+      "tOffsetMs": 2500
+    } ]
+  }, {
+    "tStartMs": 528387,
+    "dDurationMs": 1514,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 528397,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "piece."
+    } ]
+  }, {
+    "tStartMs": 529891,
+    "dDurationMs": 1506,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 529901,
+    "dDurationMs": 3196,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    } ]
+  }, {
+    "tStartMs": 531387,
+    "dDurationMs": 1710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 531397,
+    "dDurationMs": 3744,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "That's"
+    }, {
+      "utf8": " it",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " for",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " this",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " one.",
+      "tOffsetMs": 800
+    }, {
+      "utf8": " I'll",
+      "tOffsetMs": 1300
+    }, {
+      "utf8": " see",
+      "tOffsetMs": 1400
+    }, {
+      "utf8": " you",
+      "tOffsetMs": 1600
+    } ]
+  }, {
+    "tStartMs": 533087,
+    "dDurationMs": 2054,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 533097,
+    "dDurationMs": 4064,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "guys"
+    }, {
+      "utf8": " in",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " the",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " next",
+      "tOffsetMs": 600
+    }, {
+      "utf8": " one.",
+      "tOffsetMs": 900
+    } ]
+  }, {
+    "tStartMs": 535131,
+    "dDurationMs": 2030,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 535141,
+    "dDurationMs": 2020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e [music]",
+      "isSpeakerChange": 1
+    } ]
+  }, {
+    "tStartMs": 540371,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 540381,
+    "dDurationMs": 2020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[music]"
+    } ]
+  } ]
+}

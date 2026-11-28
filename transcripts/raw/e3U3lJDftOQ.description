@@ -1,0 +1,19 @@
+the ui of my first ever roblox game and what i'd improve, then two ways to make a game ui with ai that work way better: claude fable 5.2 drawing every piece as layers in yorusphoto (my fork of photocraft, not public yet), and gpt's new image model making every layer from prompts. in the end i combined both
+
+photocraft, free and open source (yorusphoto is my fork of it): https://github.com/storytold/photocraft
+how to set up photocraft and connect it to your ai, my vfx video: https://youtu.be/7VQpF5ERE0M
+join the yorusdevs discord, we share ai workflows and ai tools there: https://discord.gg/P9zKXJdWpj
+
+0:00 intro
+0:31 my first try at game ui
+1:15 six things to improve
+2:13 research a game you like
+2:34 the new ui's logic
+4:11 method 1: the ai draws every piece (fable 5.2)
+5:52 the new ui in the game
+6:34 the tour
+7:44 method 2: gpt's image model, layer by layer
+8:28 side by side
+9:17 which one should you use
+
+#ai #claude #robloxdev #gamedev #gameui #roblox #aiworkflow
