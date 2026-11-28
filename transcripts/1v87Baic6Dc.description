@@ -1,0 +1,26 @@
+how i made both trailers for my roblox game with claude opus 5.5. the first one is free, the game plays it by itself. the second one is an ai video made with seedance and that one costs money. you dont need to code or set up obs yourself, you just tell your ai what you want
+
+seedance on byteplus ark: https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-2-5
+the same model on fal: https://fal.ai/models/bytedance/seedance-2.5/reference-to-video
+the same model on replicate: https://replicate.com/bytedance/seedance-2.5
+filmcraft, free and open source: https://github.com/storytold/filmcraft
+obs: https://obsproject.com
+play the game on roblox: https://www.roblox.com/games/85283177571368
+join the yorusdevs discord, we share ai workflows and ai tools there: https://discord.gg/P9zKXJdWpj
+
+0:00 intro
+0:31 what you need
+0:50 part 1 (free), step 1: the song
+1:25 step 2: the shot list
+1:49 step 3: a director inside the game
+2:35 step 4: watch it
+3:26 step 5: record it with obs
+4:05 step 6: cut it with code, color it in filmcraft
+5:21 part 2 (ai video), step 7: the pictures
+5:49 step 8: the animatic in blender
+6:15 step 9: seedance 2.5
+6:57 step 10: what it gets wrong
+7:23 last step: the sound
+7:46 both workflows
+
+#ai #claude #robloxdev #gamedev #trailer #aivideo #seedance #roblox #aiworkflow
